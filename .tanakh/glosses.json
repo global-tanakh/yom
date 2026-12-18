@@ -1,0 +1,13149 @@
+{
+"format": "make-tanakh-glosses/1",
+"language": "yom",
+"source": {
+"repo": "larsgson/make-tanakh-work",
+"commit": "11031214",
+"editions": [
+"yom_BSB"
+],
+"chapters": 95
+},
+"licence": "CC0-1.0 (counts from our drafts); lexemes: MACULA Hebrew (WLC) via lexeme-spine-macula, CC BY 4.0",
+"lexemes": {
+"hbo:0001": [
+[
+"dise",
+27
+],
+[
+"bakulu",
+12
+],
+[
+"tata",
+2
+],
+[
+"dikanda",
+1
+]
+],
+"hbo:0006": [
+[
+"luela bungana",
+1
+],
+[
+"bunga",
+1
+]
+],
+"hbo:0015a": [
+[
+"tata",
+1
+]
+],
+"hbo:0057": [
+[
+"bidilu",
+1
+]
+],
+"hbo:0060": [
+[
+"nionga",
+1
+]
+],
+"hbo:0068": [
+[
+"matadi",
+5
+]
+],
+"hbo:0076": [
+[
+"ziphuta",
+1
+]
+],
+"hbo:0085": [
+[
+"abalahami",
+32
+],
+[
+"abalahami abalahami",
+1
+]
+],
+"hbo:0087": [
+[
+"abalami",
+18
+]
+],
+"hbo:0113": [
+[
+"pfumu",
+10
+]
+],
+"hbo:0120": [
+[
+"mutu",
+11
+],
+[
+"batu",
+6
+]
+],
+"hbo:0127": [
+[
+"ntoto",
+13
+]
+],
+"hbo:0134": [
+[
+"bima tsi",
+1
+]
+],
+"hbo:0136": [
+[
+"pfumu",
+3
+]
+],
+"hbo:0151": [
+[
+"adolami",
+1
+]
+],
+"hbo:0157": [
+[
+"zola",
+2
+],
+[
+"wunzolanga",
+1
+],
+[
+"zolanga",
+1
+],
+[
+"wunzola",
+1
+]
+],
+"hbo:0168": [
+[
+"nzo zingoto",
+3
+],
+[
+"nzo ngoto",
+3
+],
+[
+"zinzo zingoto",
+1
+],
+[
+"lido",
+1
+]
+],
+"hbo:0175": [
+[
+"aloni",
+25
+]
+],
+"hbo:0176": [
+[
+"voti",
+2
+]
+],
+"hbo:0182": [
+[
+"diba",
+1
+]
+],
+"hbo:0194": [
+[
+"mananga",
+1
+]
+],
+"hbo:0199": [
+[
+"vayi bukiedika",
+1
+]
+],
+"hbo:0212": [
+[
+"malu",
+1
+]
+],
+"hbo:0215": [
+[
+"kuba vana kiezila",
+1
+],
+[
+"divana kiezila",
+1
+]
+],
+"hbo:0216": [
+[
+"kiezila",
+5
+]
+],
+"hbo:0226": [
+[
+"bidimbu",
+4
+],
+[
+"dimbu",
+1
+]
+],
+"hbo:0227": [
+[
+"tona",
+3
+],
+[
+"buna",
+1
+]
+],
+"hbo:0241": [
+[
+"makutu",
+2
+]
+],
+"hbo:0251": [
+[
+"bakhomba",
+21
+],
+[
+"khomba",
+10
+],
+[
+"khombꞌandi",
+4
+],
+[
+"khombꞌaku",
+3
+],
+[
+"bawu",
+2
+],
+[
+"bakambasana",
+1
+],
+[
+"ndiandi",
+1
+]
+],
+"hbo:0256": [
+[
+"akabi",
+8
+]
+],
+"hbo:0259": [
+[
+"wumosi",
+10
+],
+[
+"kimosi",
+4
+],
+[
+"kitheti",
+4
+],
+[
+"dimosi",
+3
+],
+[
+"yimosi",
+2
+],
+[
+"bumosi",
+1
+],
+[
+"mutu wumosi",
+1
+],
+[
+"kaka",
+1
+]
+],
+"hbo:0260": [
+[
+"biti",
+1
+]
+],
+"hbo:0269": [
+[
+"khombꞌandi nketo",
+3
+],
+[
+"khomba",
+1
+]
+],
+"hbo:0270": [
+[
+"zikangama",
+1
+],
+[
+"babaka ntoto",
+1
+],
+[
+"simba",
+1
+]
+],
+"hbo:0272": [
+[
+"ntoto",
+1
+]
+],
+"hbo:0305": [
+[
+"enati",
+1
+]
+],
+"hbo:0310": [
+[
+"ku manima",
+7
+],
+[
+"bu mavioka",
+3
+],
+[
+"kulandakana",
+2
+],
+[
+"bawu",
+2
+],
+[
+"landakana",
+2
+],
+[
+"lunlandakana",
+2
+],
+[
+"bu",
+1
+],
+[
+"ku ndambu yinkaka",
+1
+]
+],
+"hbo:0312": [
+[
+"zinkaka",
+5
+],
+[
+"yinkaka",
+1
+],
+[
+"dinkaka",
+1
+]
+],
+"hbo:0314": [
+[
+"thangu",
+1
+]
+],
+"hbo:0322": [
+[
+"ngeyo",
+1
+]
+],
+"hbo:0339": [
+[
+"disimu",
+1
+]
+],
+"hbo:0341": [
+[
+"bambeni",
+3
+]
+],
+"hbo:0346": [
+[
+"kuevi",
+1
+]
+],
+"hbo:0348": [
+[
+"zezabeli",
+1
+]
+],
+"hbo:0352": [
+[
+"dimemi bakala",
+1
+],
+[
+"dimemi",
+1
+]
+],
+"hbo:0362": [
+[
+"elimi",
+2
+]
+],
+"hbo:0369": [
+[
+"kusia ko",
+7
+],
+[
+"mutu ko",
+4
+],
+[
+"ko",
+4
+],
+[
+"kuisi ko",
+2
+],
+[
+"wusia ba ko",
+2
+],
+[
+"yisi ko",
+2
+],
+[
+"ko wuba",
+1
+],
+[
+"yisia ba ko",
+1
+]
+],
+"hbo:0370": [
+[
+"kuevi",
+1
+]
+],
+"hbo:0376": [
+[
+"mutu",
+19
+],
+[
+"bakala",
+9
+],
+[
+"batu",
+8
+],
+[
+"kadika",
+7
+],
+[
+"mutu wumosi",
+2
+],
+[
+"wumosi",
+2
+],
+[
+"babakala",
+2
+],
+[
+"minkiti",
+1
+]
+],
+"hbo:0386": [
+[
+"buangu",
+1
+]
+],
+"hbo:0389": [
+[
+"vayi",
+2
+],
+[
+"kaka",
+1
+]
+],
+"hbo:0398": [
+[
+"dia",
+11
+],
+[
+"luela dia",
+3
+],
+[
+"wudia",
+2
+],
+[
+"kidia",
+2
+],
+[
+"bela dia",
+2
+],
+[
+"wulenda dia",
+1
+],
+[
+"ndidia",
+1
+],
+[
+"kadianga",
+1
+]
+],
+"hbo:0400": [
+[
+"bidia",
+2
+],
+[
+"dia",
+2
+]
+],
+"hbo:0402": [
+[
+"dia",
+1
+]
+],
+"hbo:0408": [
+[
+"bika",
+9
+],
+[
+"lubika",
+8
+],
+[
+"ndilendi ko",
+1
+],
+[
+"babika",
+1
+]
+],
+"hbo:0410": [
+[
+"nzambi",
+5
+]
+],
+"hbo:0413": [
+[
+"kuidi",
+48
+],
+[
+"mu",
+16
+],
+[
+"ku",
+13
+],
+[
+"wubakamba",
+9
+],
+[
+"ayi",
+6
+],
+[
+"wunkamba",
+5
+],
+[
+"va",
+4
+],
+[
+"bawu",
+4
+]
+],
+"hbo:0423": [
+[
+"ndefi",
+1
+]
+],
+"hbo:0426": [
+[
+"nzambi",
+1
+]
+],
+"hbo:0428": [
+[
+"mama",
+7
+],
+[
+"bawu",
+2
+],
+[
+"momo",
+2
+],
+[
+"ziawu",
+2
+],
+[
+"biobi",
+1
+],
+[
+"yayi",
+1
+]
+],
+"hbo:0430": [
+[
+"nzambi",
+133
+],
+[
+"zinzambi",
+12
+]
+],
+"hbo:0435": [
+[
+"elulu",
+1
+]
+],
+"hbo:0452": [
+[
+"eli",
+12
+]
+],
+"hbo:0477": [
+[
+"elisa",
+1
+]
+],
+"hbo:0481a": [
+[
+"kanga",
+1
+]
+],
+"hbo:0485": [
+[
+"mimvumba",
+2
+],
+[
+"mvumba",
+2
+]
+],
+"hbo:0490": [
+[
+"difuola",
+1
+]
+],
+"hbo:0505": [
+[
+"mili",
+2
+]
+],
+"hbo:0517": [
+[
+"ngudi",
+3
+],
+[
+"khayꞌandi",
+1
+]
+],
+"hbo:0518": [
+[
+"enati",
+17
+],
+[
+"voti",
+6
+],
+[
+"botula",
+5
+],
+[
+"kaka",
+1
+],
+[
+"ko",
+1
+],
+[
+"vayi",
+1
+],
+[
+"balendi ko",
+1
+],
+[
+"kalendi ko",
+1
+]
+],
+"hbo:0519": [
+[
+"mvika",
+4
+],
+[
+"nketo mvika",
+3
+]
+],
+"hbo:0520": [
+[
+"zikude",
+3
+]
+],
+"hbo:0539": [
+[
+"bawilukila",
+2
+],
+[
+"wilukila",
+2
+],
+[
+"wuwilukila",
+1
+],
+[
+"mamonika kiedika",
+1
+],
+[
+"kunwilukila",
+1
+]
+],
+"hbo:0553": [
+[
+"ba bukhafi",
+1
+],
+[
+"nsualu",
+1
+]
+],
+"hbo:0559": [
+[
+"wukamba",
+58
+],
+[
+"wutuba",
+55
+],
+[
+"wunkamba",
+14
+],
+[
+"batuba",
+14
+],
+[
+"wubakamba",
+11
+],
+[
+"wuvutula",
+8
+],
+[
+"yinkamba",
+5
+],
+[
+"bakamba",
+5
+]
+],
+"hbo:0567": [
+[
+"amoli",
+2
+]
+],
+"hbo:0571": [
+[
+"kiedika",
+1
+]
+],
+"hbo:0572": [
+[
+"sakosi",
+2
+]
+],
+"hbo:0575": [
+[
+"thangu mbi",
+2
+]
+],
+"hbo:0577": [
+[
+"mawu",
+1
+]
+],
+"hbo:0584": [
+[
+"badila",
+1
+]
+],
+"hbo:0587": [
+[
+"beto",
+4
+]
+],
+"hbo:0589": [
+[
+"minu",
+26
+],
+[
+"beto",
+1
+]
+],
+"hbo:0591": [
+[
+"masuwa",
+1
+]
+],
+"hbo:0595": [
+[
+"minu",
+16
+]
+],
+"hbo:0609": [
+[
+"asa",
+4
+]
+],
+"hbo:0615": [
+[
+"bakangama",
+1
+]
+],
+"hbo:0622": [
+[
+"wuyenda kutakana",
+1
+],
+[
+"wela fua kutakana",
+1
+],
+[
+"kafuila",
+1
+],
+[
+"wela kumvedisa",
+1
+],
+[
+"bakutakana",
+1
+]
+],
+"hbo:0623": [
+[
+"asafi",
+1
+]
+],
+"hbo:0631": [
+[
+"wusiala",
+1
+],
+[
+"wukubika",
+1
+],
+[
+"bankanga",
+1
+]
+],
+"hbo:0637": [
+[
+"a",
+1
+],
+[
+"buna",
+1
+]
+],
+"hbo:0639": [
+[
+"zizi",
+2
+],
+[
+"wufuema",
+2
+],
+[
+"nganzi",
+2
+],
+[
+"wufuemina",
+1
+]
+],
+"hbo:0644a": [
+[
+"vanga dipha",
+1
+]
+],
+"hbo:0653": [
+[
+"nkobo",
+1
+]
+],
+"hbo:0657": [
+[
+"vayi",
+1
+]
+],
+"hbo:0676": [
+[
+"nlembo",
+1
+]
+],
+"hbo:0697": [
+[
+"makhoko",
+4
+]
+],
+"hbo:0702": [
+[
+"ziya",
+4
+],
+[
+"kinya",
+1
+],
+[
+"miya",
+1
+]
+],
+"hbo:0705": [
+[
+"makumaya",
+10
+]
+],
+"hbo:0727": [
+[
+"kesi",
+3
+]
+],
+"hbo:0734": [
+[
+"nzila",
+1
+]
+],
+"hbo:0736": [
+[
+"nkangu",
+1
+]
+],
+"hbo:0748": [
+[
+"wuzinga biwombo",
+1
+],
+[
+"zinga biwombo",
+1
+],
+[
+"wela zinga biwombo",
+1
+]
+],
+"hbo:0753": [
+[
+"ndambu",
+1
+]
+],
+"hbo:0758": [
+[
+"sili",
+4
+],
+[
+"alami",
+1
+]
+],
+"hbo:0761": [
+[
+"muisi alami",
+2
+]
+],
+"hbo:0775": [
+[
+"alifazadi",
+2
+]
+],
+"hbo:0776": [
+[
+"tsi",
+121
+],
+[
+"ntoto",
+34
+],
+[
+"zitsi",
+3
+],
+[
+"va ntoto",
+2
+],
+[
+"ku ntoto",
+1
+]
+],
+"hbo:0779": [
+[
+"ndiela singa",
+1
+]
+],
+"hbo:0783": [
+[
+"atasekesesi",
+1
+]
+],
+"hbo:0784": [
+[
+"mbazu",
+18
+]
+],
+"hbo:0801": [
+[
+"dikaba mbazu",
+1
+]
+],
+"hbo:0802": [
+[
+"nketo",
+14
+],
+[
+"nketoꞌandi",
+5
+],
+[
+"baketo",
+4
+],
+[
+"nketoꞌaku",
+1
+],
+[
+"difuola",
+1
+]
+],
+"hbo:0804": [
+[
+"asuli",
+4
+]
+],
+"hbo:0817": [
+[
+"dikaba masumu",
+1
+]
+],
+"hbo:0819": [
+[
+"masumu",
+2
+]
+],
+"hbo:0834": [
+[
+"wowo",
+24
+],
+[
+"yoyi",
+21
+],
+[
+"biobi",
+13
+],
+[
+"bobo",
+13
+],
+[
+"kioki",
+11
+],
+[
+"diodi",
+9
+],
+[
+"momo",
+8
+],
+[
+"bu",
+8
+]
+],
+"hbo:0842": [
+[
+"asela",
+1
+],
+[
+"tumba asela",
+1
+]
+],
+"hbo:0853": [
+[
+"minu",
+6
+],
+[
+"bawu",
+5
+],
+[
+"ngeyo",
+4
+],
+[
+"banlenda",
+3
+],
+[
+"beno",
+3
+],
+[
+"wuba",
+3
+],
+[
+"ziawu",
+2
+],
+[
+"wuntula",
+2
+]
+],
+"hbo:0854": [
+[
+"ayi",
+11
+],
+[
+"yandi",
+4
+],
+[
+"va kimosi",
+4
+],
+[
+"kuidi",
+3
+],
+[
+"va",
+2
+],
+[
+"wubakamba",
+1
+],
+[
+"wutukamba",
+1
+]
+],
+"hbo:0856": [
+[
+"etibali",
+1
+]
+],
+"hbo:0859": [
+[
+"ngeyo",
+20
+],
+[
+"widi",
+1
+]
+],
+"hbo:0859a": [
+[
+"beno",
+13
+],
+[
+"luela",
+1
+],
+[
+"luniungutila",
+1
+]
+],
+"hbo:0871a": [
+[
+"mu",
+320
+],
+[
+"va",
+38
+],
+[
+"ku",
+26
+],
+[
+"bu",
+14
+],
+[
+"ayi",
+6
+],
+[
+"kuidi",
+4
+],
+[
+"bila",
+3
+],
+[
+"bibulu",
+2
+]
+],
+"hbo:0871b": [
+[
+"landila",
+1
+],
+[
+"mu",
+1
+]
+],
+"hbo:0875": [
+[
+"dibulu",
+2
+]
+],
+"hbo:0884": [
+[
+"bele seba",
+1
+]
+],
+"hbo:0894": [
+[
+"babiloni",
+6
+]
+],
+"hbo:0899": [
+[
+"minledi",
+2
+],
+[
+"nledi",
+1
+],
+[
+"nlediꞌandi",
+1
+]
+],
+"hbo:0905": [
+[
+"veka",
+2
+],
+[
+"kaka",
+1
+],
+[
+"botula",
+1
+]
+],
+"hbo:0905a": [
+[
+"minti",
+4
+]
+],
+"hbo:0908": [
+[
+"kayindula",
+1
+]
+],
+"hbo:0922": [
+[
+"wukambulu kima",
+1
+]
+],
+"hbo:0929": [
+[
+"bibulu",
+11
+]
+],
+"hbo:0935": [
+[
+"bayiza",
+5
+],
+[
+"bakuma",
+4
+],
+[
+"wukuma",
+4
+],
+[
+"kota",
+4
+],
+[
+"wukota",
+3
+],
+[
+"bakota",
+3
+],
+[
+"wulembo kuiza",
+2
+],
+[
+"banata",
+2
+]
+],
+"hbo:0943": [
+[
+"balembo zimbala",
+1
+]
+],
+"hbo:0953": [
+[
+"dibulu",
+6
+],
+[
+"nloko",
+2
+]
+],
+"hbo:0954a": [
+[
+"kalembo zingila",
+1
+]
+],
+"hbo:0957": [
+[
+"bima buyibila",
+1
+]
+],
+"hbo:0959": [
+[
+"bamlenza",
+2
+],
+[
+"lenza",
+1
+]
+],
+"hbo:0961": [
+[
+"buyibila",
+1
+]
+],
+"hbo:0974": [
+[
+"luela tota",
+1
+]
+],
+"hbo:0977": [
+[
+"zisobolo",
+1
+],
+[
+"sobula",
+1
+],
+[
+"ndisobula",
+1
+],
+[
+"masodi",
+1
+],
+[
+"misobula",
+1
+]
+],
+"hbo:0990": [
+[
+"vumu",
+1
+]
+],
+"hbo:0992": [
+[
+"mbongo",
+1
+]
+],
+"hbo:0994": [
+[
+"ndikulomba",
+2
+]
+],
+"hbo:0995": [
+[
+"nduenga",
+1
+],
+[
+"sudika",
+1
+]
+],
+"hbo:0996": [
+[
+"va khatitsika",
+4
+],
+[
+"ayi",
+3
+],
+[
+"ngeyo",
+1
+],
+[
+"va khatitsikꞌawu",
+1
+]
+],
+"hbo:1004": [
+[
+"nzo",
+31
+],
+[
+"zinzo",
+9
+],
+[
+"dikanda",
+4
+],
+[
+"nloko",
+3
+],
+[
+"nzoꞌandi",
+2
+],
+[
+"nzoꞌama",
+1
+],
+[
+"mu nzo",
+1
+],
+[
+"basi nzo",
+1
+]
+],
+"hbo:1008": [
+[
+"beteli",
+2
+]
+],
+"hbo:1047": [
+[
+"beti peyoli",
+1
+]
+],
+"hbo:1058": [
+[
+"wudila",
+2
+],
+[
+"badila",
+2
+],
+[
+"wulembo dila",
+1
+]
+],
+"hbo:1060": [
+[
+"bana batheti",
+5
+],
+[
+"muana wutheti",
+4
+]
+],
+"hbo:1061": [
+[
+"makundi matheti",
+1
+]
+],
+"hbo:1065": [
+[
+"bidilu",
+1
+]
+],
+"hbo:1097": [
+[
+"bisi ko",
+1
+]
+],
+"hbo:1104": [
+[
+"miminina",
+1
+]
+],
+"hbo:1115": [
+[
+"kasia ko",
+1
+]
+],
+"hbo:1116": [
+[
+"bibuangu",
+1
+]
+],
+"hbo:1121": [
+[
+"bana",
+84
+],
+[
+"muana",
+18
+],
+[
+"muanꞌandi",
+10
+],
+[
+"muanꞌaku",
+8
+],
+[
+"muanꞌama",
+7
+],
+[
+"muana bakala",
+4
+],
+[
+"wumosi",
+2
+],
+[
+"wuba",
+1
+]
+],
+"hbo:1129": [
+[
+"wutunga",
+2
+],
+[
+"kathunga",
+2
+],
+[
+"bathunga",
+2
+],
+[
+"kuthungila",
+2
+],
+[
+"batunga",
+1
+],
+[
+"wuthunga",
+1
+]
+],
+"hbo:1144": [
+[
+"benzami",
+5
+]
+],
+"hbo:1165": [
+[
+"bibulu",
+2
+]
+],
+"hbo:1166": [
+[
+"ndiba bakala",
+1
+]
+],
+"hbo:1167": [
+[
+"mutu",
+1
+]
+],
+"hbo:1168": [
+[
+"bali",
+8
+]
+],
+"hbo:1189": [
+[
+"bali sefoni",
+2
+]
+],
+"hbo:1197": [
+[
+"lema",
+1
+],
+[
+"fisia bunga",
+1
+]
+],
+"hbo:1208": [
+[
+"makangama",
+1
+]
+],
+"hbo:1215": [
+[
+"tuela baka",
+1
+]
+],
+"hbo:1234": [
+[
+"wubasa",
+1
+],
+[
+"wuvasa",
+1
+],
+[
+"wuvasuka",
+1
+]
+],
+"hbo:1237": [
+[
+"mindimba",
+1
+]
+],
+"hbo:1240": [
+[
+"yuvula",
+1
+]
+],
+"hbo:1241": [
+[
+"zingombi",
+1
+],
+[
+"ngombi",
+1
+]
+],
+"hbo:1242": [
+[
+"nsuka",
+13
+]
+],
+"hbo:1245": [
+[
+"wuzola",
+1
+]
+],
+"hbo:1250": [
+[
+"ble",
+1
+]
+],
+"hbo:1254": [
+[
+"wuvanga",
+1
+],
+[
+"ndivanga",
+1
+],
+[
+"vangama",
+1
+]
+],
+"hbo:1259": [
+[
+"mvula matadi",
+7
+],
+[
+"mvula",
+1
+]
+],
+"hbo:1272": [
+[
+"wutina",
+2
+],
+[
+"batina",
+1
+]
+],
+"hbo:1277": [
+[
+"mafuta",
+1
+]
+],
+"hbo:1280": [
+[
+"minti",
+1
+]
+],
+"hbo:1285": [
+[
+"nguizani",
+18
+]
+],
+"hbo:1288": [
+[
+"mela sakumunu",
+2
+],
+[
+"ndiela kunsakumuna",
+2
+],
+[
+"ndiela kusakumuna",
+1
+],
+[
+"ndiela sakumuna bela kusakumuna",
+1
+],
+[
+"bukiedika ndiela kusakumuna buwombo",
+1
+],
+[
+"lusakumuna",
+1
+],
+[
+"wusakumuna",
+1
+],
+[
+"wela kusakumuna",
+1
+]
+],
+"hbo:1293": [
+[
+"lusakumunu",
+2
+],
+[
+"dikaba",
+1
+]
+],
+"hbo:1300": [
+[
+"zitsiemo",
+1
+]
+],
+"hbo:1310": [
+[
+"yilambulu",
+1
+]
+],
+"hbo:1311": [
+[
+"yilambulu",
+1
+]
+],
+"hbo:1320": [
+[
+"nsuni",
+5
+],
+[
+"nitu",
+4
+],
+[
+"mafuta",
+2
+],
+[
+"bima",
+1
+],
+[
+"bima moyo",
+1
+]
+],
+"hbo:1322": [
+[
+"tsoni",
+1
+]
+],
+"hbo:1323": [
+[
+"muana",
+7
+],
+[
+"bana nketo",
+2
+],
+[
+"muana nketo",
+1
+],
+[
+"nketo",
+1
+],
+[
+"muanꞌaku",
+1
+]
+],
+"hbo:1328": [
+[
+"betuweli",
+1
+]
+],
+"hbo:1342": [
+[
+"widi wuzangama beni",
+2
+]
+],
+"hbo:1366": [
+[
+"tsi",
+1
+],
+[
+"zindambu",
+1
+]
+],
+"hbo:1368": [
+[
+"bakala",
+1
+],
+[
+"lulendo",
+1
+]
+],
+"hbo:1369": [
+[
+"ndungunu",
+1
+]
+],
+"hbo:1377": [
+[
+"ngudi ntinu",
+1
+]
+],
+"hbo:1397": [
+[
+"babakala",
+1
+]
+],
+"hbo:1404": [
+[
+"pfumu nketo",
+2
+],
+[
+"pfumu",
+1
+]
+],
+"hbo:1413a": [
+[
+"bakizenga",
+1
+]
+],
+"hbo:1416": [
+[
+"masodi",
+4
+],
+[
+"mvita",
+1
+]
+],
+"hbo:1419": [
+[
+"dinneni",
+7
+],
+[
+"yingolo",
+4
+],
+[
+"manneni",
+3
+],
+[
+"yinneni",
+2
+],
+[
+"zinneni",
+2
+],
+[
+"wunneni",
+2
+],
+[
+"binneni",
+1
+],
+[
+"lunneni",
+1
+]
+],
+"hbo:1431": [
+[
+"wuyunduka",
+2
+],
+[
+"kayunduka",
+2
+],
+[
+"ndiela kitula dinneni",
+1
+],
+[
+"bayunduka",
+1
+]
+],
+"hbo:1433": [
+[
+"kinneni",
+1
+]
+],
+"hbo:1470": [
+[
+"gozani",
+1
+]
+],
+"hbo:1471": [
+[
+"dikanda",
+8
+],
+[
+"makanda",
+8
+],
+[
+"bapakanu",
+2
+],
+[
+"tsi",
+1
+]
+],
+"hbo:1478": [
+[
+"biela bungana",
+1
+],
+[
+"wuvana phemo",
+1
+]
+],
+"hbo:1481": [
+[
+"kavuanda",
+1
+]
+],
+"hbo:1516": [
+[
+"ndimba",
+1
+]
+],
+"hbo:1538": [
+[
+"kuidi kadika",
+1
+]
+],
+"hbo:1540": [
+[
+"wunata",
+1
+],
+[
+"nata buvika",
+1
+],
+[
+"zitsangu",
+1
+]
+],
+"hbo:1544": [
+[
+"bitumba",
+1
+]
+],
+"hbo:1548": [
+[
+"kamana kukungula",
+1
+]
+],
+"hbo:1551": [
+[
+"ngalili",
+1
+]
+],
+"hbo:1568": [
+[
+"galadi",
+3
+]
+],
+"hbo:1571": [
+[
+"diaka",
+4
+],
+[
+"mamvama",
+4
+],
+[
+"nkutu",
+3
+],
+[
+"veka",
+1
+],
+[
+"bukiedika",
+1
+],
+[
+"ayi",
+1
+]
+],
+"hbo:1573": [
+[
+"biti",
+1
+]
+],
+"hbo:1580": [
+[
+"bankatula mabeni",
+2
+]
+],
+"hbo:1581": [
+[
+"kamela",
+1
+]
+],
+"hbo:1588": [
+[
+"ndima",
+5
+]
+],
+"hbo:1589": [
+[
+"yiba",
+1
+]
+],
+"hbo:1616": [
+[
+"nzenza",
+2
+]
+],
+"hbo:1622": [
+[
+"giligasi",
+1
+]
+],
+"hbo:1644": [
+[
+"wela botula",
+2
+],
+[
+"botula",
+1
+]
+],
+"hbo:1648": [
+[
+"gelisomi",
+1
+]
+],
+"hbo:1653": [
+[
+"mvula",
+2
+]
+],
+"hbo:1657": [
+[
+"gosheni",
+1
+]
+],
+"hbo:1681": [
+[
+"mambu mambimbi",
+1
+]
+],
+"hbo:1696": [
+[
+"wukamba",
+5
+],
+[
+"katuba",
+5
+],
+[
+"kamba",
+4
+],
+[
+"wela tuba",
+3
+],
+[
+"wutuba",
+3
+],
+[
+"kankamba",
+2
+],
+[
+"tuba",
+2
+],
+[
+"lutubila",
+2
+]
+],
+"hbo:1697": [
+[
+"mambu",
+32
+],
+[
+"diambu",
+15
+],
+[
+"bobo",
+1
+],
+[
+"wuzaba tuba",
+1
+],
+[
+"kabakamba",
+1
+],
+[
+"bima bibafueti",
+1
+],
+[
+"wutuba",
+1
+],
+[
+"wuzaba mambu",
+1
+]
+],
+"hbo:1698": [
+[
+"nsongo",
+2
+]
+],
+"hbo:1706": [
+[
+"niosi",
+4
+]
+],
+"hbo:1710": [
+[
+"zimbizi",
+1
+]
+],
+"hbo:1732": [
+[
+"davidi",
+11
+]
+],
+"hbo:1755": [
+[
+"tsungi",
+2
+],
+[
+"zitsungi",
+1
+],
+[
+"zitsungi zioso",
+1
+]
+],
+"hbo:1785": [
+[
+"mabaka",
+1
+]
+],
+"hbo:1792": [
+[
+"wuvonga",
+1
+],
+[
+"kumvonga",
+1
+]
+],
+"hbo:1800": [
+[
+"zikambulu mafuta",
+1
+]
+],
+"hbo:1818": [
+[
+"menga",
+9
+]
+],
+"hbo:1823": [
+[
+"beto",
+1
+]
+],
+"hbo:1826a": [
+[
+"lubika tuba",
+1
+]
+],
+"hbo:1835": [
+[
+"dani",
+3
+]
+],
+"hbo:1847": [
+[
+"nzayilu",
+2
+]
+],
+"hbo:1847b": [
+[
+"diela",
+1
+]
+],
+"hbo:1851": [
+[
+"mifioti",
+2
+],
+[
+"bifioti",
+2
+]
+],
+"hbo:1854": [
+[
+"kikituka mbungi",
+1
+]
+],
+"hbo:1870": [
+[
+"nzila",
+12
+],
+[
+"zinzila",
+4
+],
+[
+"nzietolo",
+2
+],
+[
+"mu nzila",
+1
+]
+],
+"hbo:1875": [
+[
+"tomba",
+1
+]
+],
+"hbo:1882": [
+[
+"mina",
+1
+]
+],
+"hbo:1886": [
+[
+"dotani",
+2
+]
+],
+"hbo:1886a": [
+[
+"batu",
+12
+],
+[
+"buabu",
+6
+],
+[
+"ntinu",
+5
+],
+[
+"mu",
+4
+],
+[
+"mama",
+4
+],
+[
+"bobo",
+3
+],
+[
+"yayi",
+3
+],
+[
+"nloko",
+3
+]
+],
+"hbo:1886b": [
+[
+"kani",
+1
+],
+[
+"a",
+1
+]
+],
+"hbo:1886c": [
+[
+"ku",
+18
+],
+[
+"mu",
+2
+],
+[
+"ezipite",
+2
+],
+[
+"nate",
+1
+],
+[
+"va",
+1
+],
+[
+"kadesi",
+1
+],
+[
+"yilu",
+1
+],
+[
+"kuta",
+1
+]
+],
+"hbo:1886d": [
+[
+"yawu",
+12
+],
+[
+"diandi",
+6
+],
+[
+"andi",
+6
+],
+[
+"yandi",
+4
+],
+[
+"yinkamba",
+3
+],
+[
+"mandi",
+3
+],
+[
+"miandi",
+3
+],
+[
+"kiawu",
+3
+]
+],
+"hbo:1886j": [
+[
+"yiza",
+2
+],
+[
+"tulota",
+1
+],
+[
+"bika",
+1
+]
+],
+"hbo:1904": [
+[
+"angali",
+9
+]
+],
+"hbo:1930a": [
+[
+"yandi",
+9
+],
+[
+"andi",
+4
+],
+[
+"yawu",
+3
+],
+[
+"wumvana",
+2
+],
+[
+"wuloza",
+2
+],
+[
+"yoyi",
+2
+],
+[
+"kunzitisa",
+2
+],
+[
+"kiawu",
+2
+]
+],
+"hbo:1931": [
+[
+"niandi",
+17
+],
+[
+"beni",
+3
+],
+[
+"yandi",
+2
+],
+[
+"badi",
+2
+],
+[
+"bazingilanga",
+2
+],
+[
+"kadi",
+1
+],
+[
+"kavanga",
+1
+],
+[
+"kadianga",
+1
+]
+],
+"hbo:1931a": [
+[
+"yawu",
+3
+],
+[
+"yidi",
+2
+],
+[
+"yina",
+1
+],
+[
+"diambu",
+1
+],
+[
+"niandi",
+1
+]
+],
+"hbo:1954": [
+[
+"oze",
+1
+]
+],
+"hbo:1958b": [
+[
+"ziandi",
+1
+]
+],
+"hbo:1961": [
+[
+"wuba",
+11
+],
+[
+"ba",
+7
+],
+[
+"wukituka",
+6
+],
+[
+"kiba",
+5
+],
+[
+"wela ba",
+5
+],
+[
+"luela ba",
+4
+],
+[
+"baba",
+4
+],
+[
+"mayiza",
+3
+]
+],
+"hbo:1964": [
+[
+"nzo",
+1
+]
+],
+"hbo:1980": [
+[
+"wuyenda",
+14
+],
+[
+"bayenda",
+8
+],
+[
+"yenda",
+7
+],
+[
+"diatila",
+6
+],
+[
+"luenda",
+4
+],
+[
+"kuenda",
+2
+],
+[
+"yiza",
+2
+],
+[
+"tuenda",
+2
+]
+],
+"hbo:1984a": [
+[
+"zitisa",
+3
+]
+],
+"hbo:1988": [
+[
+"va",
+1
+]
+],
+"hbo:1992": [
+[
+"bawu",
+6
+],
+[
+"bina",
+3
+],
+[
+"badi",
+2
+]
+],
+"hbo:1995": [
+[
+"mawombo",
+1
+],
+[
+"yingolo",
+1
+],
+[
+"batu",
+1
+]
+],
+"hbo:2004": [
+[
+"mawu",
+2
+]
+],
+"hbo:2005": [
+[
+"tala",
+2
+],
+[
+"enati",
+1
+]
+],
+"hbo:2007": [
+[
+"zizi",
+1
+],
+[
+"mawu",
+1
+]
+],
+"hbo:2008": [
+[
+"kuaku",
+2
+],
+[
+"va",
+1
+],
+[
+"buabu",
+1
+]
+],
+"hbo:2009": [
+[
+"tala",
+37
+],
+[
+"kawu",
+5
+],
+[
+"diawu",
+1
+],
+[
+"ziawu",
+1
+]
+],
+"hbo:2013": [
+[
+"wulembika",
+1
+]
+],
+"hbo:2015": [
+[
+"wukituka",
+1
+],
+[
+"bakitula",
+1
+]
+],
+"hbo:2022": [
+[
+"mongo",
+19
+],
+[
+"miongo",
+1
+]
+],
+"hbo:2026": [
+[
+"tumvonda",
+2
+],
+[
+"kumvonda",
+1
+]
+],
+"hbo:2029": [
+[
+"weka mu buemba",
+5
+],
+[
+"widi mu buemba",
+1
+]
+],
+"hbo:2048": [
+[
+"wuba seva",
+1
+]
+],
+"hbo:2050b": [
+[
+"ayi",
+101
+],
+[
+"vayi",
+9
+],
+[
+"voti",
+3
+],
+[
+"diawu",
+2
+],
+[
+"bu",
+2
+],
+[
+"buna",
+2
+],
+[
+"luvutuka",
+1
+],
+[
+"luela",
+1
+]
+],
+"hbo:2050c": [
+[
+"andi",
+52
+],
+[
+"bandi",
+34
+],
+[
+"diandi",
+20
+],
+[
+"ziandi",
+18
+],
+[
+"kiandi",
+17
+],
+[
+"biandi",
+17
+],
+[
+"yandi",
+16
+],
+[
+"miandi",
+13
+]
+],
+"hbo:2050d": [
+[
+"ayi",
+2
+]
+],
+"hbo:2063": [
+[
+"diadi",
+5
+],
+[
+"yayi",
+4
+],
+[
+"mama",
+3
+],
+[
+"kiaki",
+3
+],
+[
+"wawu",
+2
+],
+[
+"yawu yayi",
+2
+],
+[
+"yawu",
+1
+],
+[
+"diambu diadi",
+1
+]
+],
+"hbo:2074": [
+[
+"zabuloni",
+1
+]
+],
+"hbo:2076": [
+[
+"tutambika makaba",
+1
+],
+[
+"batambika makaba",
+1
+]
+],
+"hbo:2077": [
+[
+"dikaba",
+2
+]
+],
+"hbo:2088": [
+[
+"bobo",
+13
+],
+[
+"diadi",
+12
+],
+[
+"wawu",
+5
+],
+[
+"yayi",
+4
+],
+[
+"buabu",
+4
+],
+[
+"va",
+2
+],
+[
+"niandi",
+2
+],
+[
+"diodi",
+2
+]
+],
+"hbo:2091": [
+[
+"nolo",
+7
+]
+],
+"hbo:2100": [
+[
+"yeti vuma",
+3
+]
+],
+"hbo:2108": [
+[
+"botula",
+1
+]
+],
+"hbo:2142": [
+[
+"tebuka",
+2
+],
+[
+"ndieka tebuka",
+1
+],
+[
+"wutebuka",
+1
+],
+[
+"wutebukila",
+1
+],
+[
+"nditebukila",
+1
+],
+[
+"lutebukila",
+1
+],
+[
+"tebukila moyo",
+1
+]
+],
+"hbo:2143": [
+[
+"kutebukila",
+1
+]
+],
+"hbo:2145": [
+[
+"dibakala",
+1
+],
+[
+"bakala",
+1
+]
+],
+"hbo:2173": [
+[
+"bima bimboti",
+1
+]
+],
+"hbo:2176": [
+[
+"nkunga",
+1
+]
+],
+"hbo:2180": [
+[
+"nkilꞌandi",
+1
+]
+],
+"hbo:2184": [
+[
+"masumu kitsuza",
+1
+]
+],
+"hbo:2199": [
+[
+"bayamikina",
+1
+]
+],
+"hbo:2203": [
+[
+"mafuta",
+1
+]
+],
+"hbo:2205": [
+[
+"bakulutu",
+3
+],
+[
+"nunu",
+2
+],
+[
+"bakulu",
+1
+]
+],
+"hbo:2208": [
+[
+"bununu",
+2
+]
+],
+"hbo:2209": [
+[
+"kanuna",
+1
+]
+],
+"hbo:2219": [
+[
+"wumuangina",
+1
+]
+],
+"hbo:2233": [
+[
+"nkunꞌaku",
+11
+],
+[
+"nkuna",
+1
+],
+[
+"nkunꞌandi",
+1
+]
+],
+"hbo:2236": [
+[
+"wuloza",
+1
+],
+[
+"wumuangina",
+1
+],
+[
+"bela muangina",
+1
+]
+],
+"hbo:2249": [
+[
+"abolo",
+1
+]
+],
+"hbo:2250": [
+[
+"ziphuta",
+1
+]
+],
+"hbo:2256": [
+[
+"minsinga",
+1
+]
+],
+"hbo:2275": [
+[
+"ebeloni",
+1
+]
+],
+"hbo:2280": [
+[
+"wukubika",
+1
+]
+],
+"hbo:2282": [
+[
+"nyengo",
+2
+]
+],
+"hbo:2287": [
+[
+"bansadila nyengo",
+1
+]
+],
+"hbo:2290a": [
+[
+"minledi",
+1
+]
+],
+"hbo:2296": [
+[
+"wukangama",
+1
+]
+],
+"hbo:2308": [
+[
+"kabika",
+1
+],
+[
+"tubika",
+1
+]
+],
+"hbo:2310": [
+[
+"banloza",
+1
+]
+],
+"hbo:2315": [
+[
+"vinga",
+1
+]
+],
+"hbo:2319": [
+[
+"wumona",
+1
+],
+[
+"yimona",
+1
+]
+],
+"hbo:2320": [
+[
+"ngondi",
+14
+]
+],
+"hbo:2340": [
+[
+"ivi",
+2
+]
+],
+"hbo:2344": [
+[
+"nzielo",
+3
+]
+],
+"hbo:2346": [
+[
+"luphangu",
+1
+],
+[
+"dibaka",
+1
+]
+],
+"hbo:2351": [
+[
+"nganda",
+2
+]
+],
+"hbo:2388": [
+[
+"wunsimba",
+2
+],
+[
+"kiba kingolo",
+1
+],
+[
+"ndiela kindisa",
+1
+],
+[
+"lukikindisa",
+1
+],
+[
+"kinda",
+1
+],
+[
+"bika wukikindisa",
+1
+],
+[
+"ndiba simba",
+1
+]
+],
+"hbo:2389": [
+[
+"lulendo",
+2
+],
+[
+"ngolo",
+2
+],
+[
+"yingolo",
+1
+],
+[
+"lungolo",
+1
+],
+[
+"kingolo",
+1
+]
+],
+"hbo:2390": [
+[
+"yiluta",
+1
+]
+],
+"hbo:2392": [
+[
+"lulendo",
+1
+]
+],
+"hbo:2398": [
+[
+"ndivodidi masumu",
+1
+],
+[
+"bavodidi",
+1
+],
+[
+"wuvola",
+1
+],
+[
+"kavodisa",
+1
+],
+[
+"bavola",
+1
+]
+],
+"hbo:2399": [
+[
+"masumu",
+1
+]
+],
+"hbo:2401": [
+[
+"disumu",
+2
+]
+],
+"hbo:2403": [
+[
+"masumu",
+3
+],
+[
+"disumu",
+2
+]
+],
+"hbo:2416": [
+[
+"luzingu",
+8
+],
+[
+"moyo",
+4
+],
+[
+"widi moyo",
+2
+]
+],
+"hbo:2416a": [
+[
+"moyo",
+3
+]
+],
+"hbo:2416c": [
+[
+"bulu",
+2
+],
+[
+"bibulu",
+1
+]
+],
+"hbo:2421": [
+[
+"zinga",
+1
+],
+[
+"vuza luzingu",
+1
+],
+[
+"luela babika bazinga",
+1
+],
+[
+"wela zinga",
+1
+],
+[
+"wuzinga",
+1
+]
+],
+"hbo:2428": [
+[
+"masodi",
+3
+],
+[
+"bukhafi",
+1
+]
+],
+"hbo:2436": [
+[
+"mioko",
+1
+]
+],
+"hbo:2449": [
+[
+"tusadila luvunu",
+1
+]
+],
+"hbo:2450": [
+[
+"nduenga",
+2
+],
+[
+"banduenga",
+1
+]
+],
+"hbo:2461": [
+[
+"miliki",
+3
+]
+],
+"hbo:2470": [
+[
+"wunnatisa ziphasi",
+1
+]
+],
+"hbo:2472": [
+[
+"ndozi",
+11
+],
+[
+"zindozi",
+7
+]
+],
+"hbo:2476": [
+[
+"bunga",
+1
+]
+],
+"hbo:2477": [
+[
+"hala",
+1
+]
+],
+"hbo:2483": [
+[
+"bimbevo",
+1
+]
+],
+"hbo:2490": [
+[
+"mitona",
+1
+]
+],
+"hbo:2490a": [
+[
+"batobula",
+1
+]
+],
+"hbo:2492a": [
+[
+"ndilota",
+3
+],
+[
+"wulota",
+2
+],
+[
+"tulota",
+2
+],
+[
+"wulota ndozi",
+1
+],
+[
+"lota",
+1
+]
+],
+"hbo:2498": [
+[
+"kuvuata",
+1
+]
+],
+"hbo:2504": [
+[
+"nitu",
+1
+]
+],
+"hbo:2506": [
+[
+"ndambu",
+1
+]
+],
+"hbo:2526": [
+[
+"ami",
+2
+]
+],
+"hbo:2530": [
+[
+"zinina",
+2
+],
+[
+"mimboti",
+1
+],
+[
+"wumboti",
+1
+]
+],
+"hbo:2534": [
+[
+"nganzi",
+1
+]
+],
+"hbo:2543": [
+[
+"phunda",
+4
+]
+],
+"hbo:2549": [
+[
+"yintanu",
+2
+]
+],
+"hbo:2550": [
+[
+"wummona kiadi",
+1
+],
+[
+"mona kiadi",
+1
+]
+],
+"hbo:2555": [
+[
+"mambu mambimbi",
+1
+],
+[
+"ngolo",
+1
+]
+],
+"hbo:2557": [
+[
+"mapha luvi",
+1
+]
+],
+"hbo:2560b": [
+[
+"wukiyubila",
+1
+]
+],
+"hbo:2563b": [
+[
+"tuma",
+1
+]
+],
+"hbo:2564": [
+[
+"mafuta",
+1
+]
+],
+"hbo:2568": [
+[
+"tanu",
+3
+],
+[
+"mintanu",
+2
+],
+[
+"zitanu",
+2
+]
+],
+"hbo:2571": [
+[
+"bakubama mvita",
+1
+]
+],
+"hbo:2572": [
+[
+"makumatanu",
+2
+]
+],
+"hbo:2573": [
+[
+"mvungu",
+3
+]
+],
+"hbo:2574": [
+[
+"amati",
+1
+]
+],
+"hbo:2580": [
+[
+"nlemvo",
+5
+]
+],
+"hbo:2583": [
+[
+"batula",
+4
+],
+[
+"luela tula",
+1
+],
+[
+"wutula",
+1
+],
+[
+"bavuanda",
+1
+]
+],
+"hbo:2603": [
+[
+"kakumona kiadi",
+1
+],
+[
+"monisa kiadi",
+1
+]
+],
+"hbo:2617": [
+[
+"kiadi",
+1
+],
+[
+"luzolo",
+1
+]
+],
+"hbo:2623": [
+[
+"kisadi kinlongo",
+1
+]
+],
+"hbo:2636": [
+[
+"bima",
+1
+]
+],
+"hbo:2637": [
+[
+"mana",
+2
+]
+],
+"hbo:2649": [
+[
+"nsualu",
+1
+]
+],
+"hbo:2654": [
+[
+"wutuzodidi",
+1
+],
+[
+"wuzola",
+1
+]
+],
+"hbo:2656": [
+[
+"luzolo",
+1
+]
+],
+"hbo:2676": [
+[
+"midi",
+1
+]
+],
+"hbo:2677": [
+[
+"khatitsika",
+1
+]
+],
+"hbo:2689": [
+[
+"tulumbeta",
+1
+]
+],
+"hbo:2691": [
+[
+"luphangu",
+1
+]
+],
+"hbo:2706": [
+[
+"zinzengolo",
+2
+],
+[
+"nsiku",
+1
+]
+],
+"hbo:2708": [
+[
+"minsiku",
+4
+],
+[
+"zinzengolo",
+1
+]
+],
+"hbo:2719": [
+[
+"sabala",
+4
+],
+[
+"zisabala",
+1
+]
+],
+"hbo:2722": [
+[
+"holebi",
+2
+]
+],
+"hbo:2724": [
+[
+"ntoto wuyuma",
+2
+]
+],
+"hbo:2729": [
+[
+"bakukumuka",
+2
+],
+[
+"wunikuka",
+1
+]
+],
+"hbo:2734": [
+[
+"wufuema",
+3
+],
+[
+"fuema",
+1
+],
+[
+"wufuemina",
+1
+]
+],
+"hbo:2747": [
+[
+"kima kisalu",
+1
+]
+],
+"hbo:2748": [
+[
+"bansadilanga mazi",
+2
+],
+[
+"batu basadilanga mazi",
+1
+],
+[
+"basadilanga mazi",
+1
+]
+],
+"hbo:2750": [
+[
+"nganzi yingolo",
+1
+]
+],
+"hbo:2758": [
+[
+"kuna",
+1
+]
+],
+"hbo:2763": [
+[
+"wufueti vonda moso",
+1
+]
+],
+"hbo:2771a": [
+[
+"alani",
+2
+]
+],
+"hbo:2790a": [
+[
+"luela ba dio",
+1
+]
+],
+"hbo:2803": [
+[
+"kankitudila",
+1
+],
+[
+"kunzitisa",
+1
+]
+],
+"hbo:2820": [
+[
+"yimina",
+2
+]
+],
+"hbo:2821": [
+[
+"yiba tombi",
+1
+]
+],
+"hbo:2822": [
+[
+"tombi",
+6
+]
+],
+"hbo:2850": [
+[
+"iti",
+2
+]
+],
+"hbo:2859a": [
+[
+"nzitu",
+1
+]
+],
+"hbo:2865": [
+[
+"ba kiadi",
+1
+]
+],
+"hbo:2876": [
+[
+"masodi",
+3
+],
+[
+"minsungi",
+1
+]
+],
+"hbo:2881": [
+[
+"wukisukula",
+1
+]
+],
+"hbo:2883": [
+[
+"wudiama",
+1
+]
+],
+"hbo:2885": [
+[
+"pheti",
+1
+]
+],
+"hbo:2891": [
+[
+"wela vedoso",
+2
+],
+[
+"wuvedoso",
+1
+]
+],
+"hbo:2896": [
+[
+"mamboti",
+4
+],
+[
+"mimboti",
+3
+],
+[
+"wumboti",
+2
+],
+[
+"bumboti",
+2
+],
+[
+"yimboti",
+2
+],
+[
+"yimbote",
+2
+],
+[
+"diambu dimboti",
+1
+],
+[
+"wuzodidi",
+1
+]
+],
+"hbo:2912": [
+[
+"wukibukuna",
+1
+]
+],
+"hbo:2916": [
+[
+"nyamba",
+2
+]
+],
+"hbo:2919": [
+[
+"bimi",
+3
+]
+],
+"hbo:2934": [
+[
+"wusueka",
+1
+]
+],
+"hbo:2945": [
+[
+"bana",
+1
+],
+[
+"bana bafioti",
+1
+]
+],
+"hbo:2962": [
+[
+"wukidi ko",
+1
+],
+[
+"bikidi ko",
+1
+],
+[
+"tuamina",
+1
+]
+],
+"hbo:2963": [
+[
+"kizenga kaka",
+1
+]
+],
+"hbo:2967a": [
+[
+"minu",
+47
+],
+[
+"ama",
+28
+],
+[
+"diama",
+10
+],
+[
+"bama",
+8
+],
+[
+"muanꞌama",
+7
+],
+[
+"mama",
+6
+],
+[
+"kiama",
+5
+],
+[
+"biama",
+3
+]
+],
+"hbo:2974": [
+[
+"wuzola",
+1
+]
+],
+"hbo:2975": [
+[
+"nzadi",
+11
+]
+],
+"hbo:2983": [
+[
+"yebusi",
+2
+]
+],
+"hbo:3004": [
+[
+"ntoto wuyuma",
+2
+]
+],
+"hbo:3027": [
+[
+"koko",
+28
+],
+[
+"mioko",
+18
+],
+[
+"nlembo",
+2
+],
+[
+"ndambu",
+1
+],
+[
+"mutu wunkaka",
+1
+],
+[
+"ndikuvana",
+1
+],
+[
+"lulendo",
+1
+],
+[
+"mu koko",
+1
+]
+],
+"hbo:3028": [
+[
+"koko",
+1
+]
+],
+"hbo:3034": [
+[
+"vutudila matondo",
+1
+]
+],
+"hbo:3045": [
+[
+"zaba",
+8
+],
+[
+"bazaba",
+3
+],
+[
+"wuzaba",
+3
+],
+[
+"ndizebi",
+3
+],
+[
+"wuzebi",
+2
+],
+[
+"nzebi",
+2
+],
+[
+"luela zaba",
+2
+],
+[
+"zebi",
+1
+]
+],
+"hbo:3050": [
+[
+"yave",
+1
+]
+],
+"hbo:3051": [
+[
+"bika",
+1
+]
+],
+"hbo:3061": [
+[
+"yuda",
+1
+]
+],
+"hbo:3063": [
+[
+"yuda",
+14
+]
+],
+"hbo:3068": [
+[
+"yave",
+236
+],
+[
+"niandi",
+1
+]
+],
+"hbo:3091": [
+[
+"zosue",
+4
+]
+],
+"hbo:3117": [
+[
+"lumbu",
+25
+],
+[
+"bilumbu",
+24
+],
+[
+"buabu",
+14
+],
+[
+"kadika lumbu",
+3
+],
+[
+"thangu",
+2
+],
+[
+"zithangu",
+1
+],
+[
+"lumbu lumbu",
+1
+],
+[
+"mivioka",
+1
+]
+],
+"hbo:3119": [
+[
+"muini",
+3
+]
+],
+"hbo:3130": [
+[
+"zozefi",
+39
+],
+[
+"babotula",
+1
+]
+],
+"hbo:3162a": [
+[
+"va kimosi",
+2
+],
+[
+"kimosi",
+1
+]
+],
+"hbo:3173": [
+[
+"wumosi kaka",
+3
+]
+],
+"hbo:3201": [
+[
+"lenda",
+5
+],
+[
+"wulenda",
+1
+],
+[
+"nunga",
+1
+],
+[
+"tulenda nunga",
+1
+]
+],
+"hbo:3205": [
+[
+"wubuta",
+4
+],
+[
+"wubutila",
+2
+],
+[
+"kambutila",
+2
+],
+[
+"kumbutila bana",
+1
+],
+[
+"wubutukila",
+1
+],
+[
+"kabutila",
+1
+],
+[
+"buta",
+1
+],
+[
+"wubutukidi",
+1
+]
+],
+"hbo:3206": [
+[
+"muana",
+13
+],
+[
+"matoko",
+1
+]
+],
+"hbo:3209": [
+[
+"bela butuka",
+1
+]
+],
+"hbo:3211": [
+[
+"bana",
+1
+]
+],
+"hbo:3213": [
+[
+"lunionga",
+1
+]
+],
+"hbo:3220": [
+[
+"mbu",
+24
+]
+],
+"hbo:3225": [
+[
+"lubakala",
+1
+],
+[
+"koko lubakala",
+1
+]
+],
+"hbo:3243": [
+[
+"wumvana mabeni",
+2
+],
+[
+"kavana",
+1
+]
+],
+"hbo:3243a": [
+[
+"vana mabeni",
+1
+]
+],
+"hbo:3245": [
+[
+"tula fondasio",
+1
+],
+[
+"fondasio yitungulu",
+1
+]
+],
+"hbo:3246": [
+[
+"wutona",
+1
+]
+],
+"hbo:3254": [
+[
+"buela",
+4
+],
+[
+"bela kukutakana",
+1
+],
+[
+"lulendi buela",
+1
+],
+[
+"ndiela yika",
+1
+],
+[
+"wuyika",
+1
+]
+],
+"hbo:3256": [
+[
+"wulubeta",
+1
+],
+[
+"ndiela kulubeta",
+1
+]
+],
+"hbo:3272": [
+[
+"zindongi",
+1
+]
+],
+"hbo:3282": [
+[
+"bila",
+1
+],
+[
+"bu",
+1
+]
+],
+"hbo:3289": [
+[
+"bankamba",
+1
+],
+[
+"wuyindula",
+1
+]
+],
+"hbo:3289a": [
+[
+"ndongi",
+1
+]
+],
+"hbo:3290": [
+[
+"yakobi",
+10
+]
+],
+"hbo:3303": [
+[
+"kitoko",
+2
+],
+[
+"kinuani",
+1
+]
+],
+"hbo:3312": [
+[
+"yefune",
+2
+]
+],
+"hbo:3315": [
+[
+"zafeti",
+1
+]
+],
+"hbo:3318": [
+[
+"batotuka",
+4
+],
+[
+"wubotula",
+4
+],
+[
+"ndiela botula",
+2
+],
+[
+"totuka",
+2
+],
+[
+"katotuka",
+1
+],
+[
+"wuntotula",
+1
+],
+[
+"miela totuka",
+1
+],
+[
+"wuzawula",
+1
+]
+],
+"hbo:3320": [
+[
+"wutelama",
+1
+],
+[
+"lutelama ngolo",
+1
+]
+],
+"hbo:3327": [
+[
+"isaki",
+19
+]
+],
+"hbo:3332": [
+[
+"dukulanu",
+1
+]
+],
+"hbo:3335": [
+[
+"wuvanga",
+1
+],
+[
+"kavanga",
+1
+]
+],
+"hbo:3336": [
+[
+"mayindu",
+1
+]
+],
+"hbo:3351": [
+[
+"bima moyo",
+1
+]
+],
+"hbo:3364": [
+[
+"fueti kotuka",
+1
+]
+],
+"hbo:3372": [
+[
+"mona tsisi",
+6
+],
+[
+"bamona tsisi",
+2
+],
+[
+"wumona tsisi",
+1
+],
+[
+"tsisi",
+1
+],
+[
+"monanga tsisi",
+1
+],
+[
+"bazitisa",
+1
+],
+[
+"mamona tsisi",
+1
+]
+],
+"hbo:3373": [
+[
+"wukinzika",
+1
+]
+],
+"hbo:3379": [
+[
+"yelobowami",
+4
+]
+],
+"hbo:3381": [
+[
+"wukulumuka",
+3
+],
+[
+"kuluka",
+2
+],
+[
+"kunata",
+1
+],
+[
+"ndiela yenda",
+1
+],
+[
+"banata",
+1
+],
+[
+"banatu",
+1
+],
+[
+"lunatina",
+1
+],
+[
+"bayenda",
+1
+]
+],
+"hbo:3383": [
+[
+"yolidani",
+5
+]
+],
+"hbo:3389": [
+[
+"yelusalemi",
+13
+]
+],
+"hbo:3390": [
+[
+"yelusalemi",
+1
+]
+],
+"hbo:3391": [
+[
+"zingondi",
+1
+]
+],
+"hbo:3394": [
+[
+"ngondi",
+1
+]
+],
+"hbo:3405": [
+[
+"yeliko",
+1
+]
+],
+"hbo:3414a": [
+[
+"yelemi",
+4
+]
+],
+"hbo:3418": [
+[
+"binlangu",
+1
+]
+],
+"hbo:3423": [
+[
+"baka",
+3
+],
+[
+"kiela ba mvingidi",
+1
+],
+[
+"kabula kiuka",
+1
+],
+[
+"wela baka",
+1
+],
+[
+"tubaka",
+1
+],
+[
+"ndiela botula",
+1
+],
+[
+"kakuka",
+1
+],
+[
+"babaka",
+1
+]
+],
+"hbo:3426": [
+[
+"biobi",
+1
+],
+[
+"midi",
+1
+],
+[
+"ndikambulu",
+1
+]
+],
+"hbo:3427": [
+[
+"bavuanda",
+6
+],
+[
+"wuvuanda",
+4
+],
+[
+"bazingilanga",
+4
+],
+[
+"wuvuandanga",
+2
+],
+[
+"vuandisa",
+2
+],
+[
+"kavuanda",
+1
+],
+[
+"vuanda",
+1
+],
+[
+"luvuanda",
+1
+]
+],
+"hbo:3444": [
+[
+"phulusu",
+2
+]
+],
+"hbo:3448": [
+[
+"yese",
+1
+]
+],
+"hbo:3458": [
+[
+"isimaeli",
+1
+]
+],
+"hbo:3459": [
+[
+"baisimaeli",
+4
+]
+],
+"hbo:3463": [
+[
+"wulembo leka",
+1
+]
+],
+"hbo:3467": [
+[
+"wuvukisa",
+1
+]
+],
+"hbo:3477": [
+[
+"mamboti",
+1
+]
+],
+"hbo:3478": [
+[
+"iseli",
+127
+]
+],
+"hbo:3498": [
+[
+"bisala",
+1
+],
+[
+"sala",
+1
+],
+[
+"kisiala",
+1
+],
+[
+"bima bisala",
+1
+],
+[
+"ndisiedi",
+1
+]
+],
+"hbo:3499": [
+[
+"bankaka",
+2
+]
+],
+"hbo:3503": [
+[
+"yetolo",
+1
+]
+],
+"hbo:3509a": [
+[
+"banga",
+46
+],
+[
+"bu",
+10
+],
+[
+"nduka nduka",
+2
+],
+[
+"bila",
+2
+],
+[
+"wufuana",
+1
+],
+[
+"buawu",
+1
+],
+[
+"enati",
+1
+],
+[
+"mu",
+1
+]
+],
+"hbo:3509b": [
+[
+"aku",
+36
+],
+[
+"ngeyo",
+34
+],
+[
+"diaku",
+17
+],
+[
+"muanꞌaku",
+12
+],
+[
+"baku",
+11
+],
+[
+"biaku",
+10
+],
+[
+"nkunꞌaku",
+10
+],
+[
+"kuaku",
+10
+]
+],
+"hbo:3509c": [
+[
+"aku",
+2
+],
+[
+"miaku",
+1
+],
+[
+"nkunꞌaku",
+1
+],
+[
+"wumueni",
+1
+],
+[
+"kuaku",
+1
+],
+[
+"kufuta",
+1
+],
+[
+"misabuka",
+1
+]
+],
+"hbo:3509e": [
+[
+"aku",
+1
+],
+[
+"kuaku",
+1
+]
+],
+"hbo:3513": [
+[
+"biba bizitu",
+1
+],
+[
+"wukinda",
+1
+],
+[
+"kinzika",
+1
+],
+[
+"wuluvuika",
+1
+],
+[
+"wela zitisa",
+1
+]
+],
+"hbo:3515": [
+[
+"luzitu",
+2
+],
+[
+"ziwombo",
+1
+],
+[
+"yingolo",
+1
+],
+[
+"mawombo",
+1
+],
+[
+"dinneni",
+1
+],
+[
+"zitu",
+1
+]
+],
+"hbo:3517": [
+[
+"ziphasi",
+1
+]
+],
+"hbo:3519": [
+[
+"nkembo",
+5
+]
+],
+"hbo:3532": [
+[
+"mamemi",
+2
+]
+],
+"hbo:3536": [
+[
+"mbazu",
+2
+]
+],
+"hbo:3537": [
+[
+"mvungu",
+3
+],
+[
+"mimvungu",
+1
+]
+],
+"hbo:3541": [
+[
+"buawu bobo",
+6
+],
+[
+"kuku",
+2
+],
+[
+"ti",
+2
+],
+[
+"kuna",
+1
+],
+[
+"bobo",
+1
+]
+],
+"hbo:3548": [
+[
+"banganga nzambi",
+2
+],
+[
+"nganga nzambi",
+2
+],
+[
+"nganga",
+1
+],
+[
+"zinganga",
+1
+],
+[
+"zinganga nzambi",
+1
+]
+],
+"hbo:3556": [
+[
+"zimbuetete",
+3
+]
+],
+"hbo:3557": [
+[
+"kukudikila",
+1
+]
+],
+"hbo:3559": [
+[
+"kadiyindudi",
+1
+],
+[
+"bela kubika",
+1
+],
+[
+"wukubika",
+1
+],
+[
+"kukisikika",
+1
+]
+],
+"hbo:3566": [
+[
+"kolesi",
+4
+]
+],
+"hbo:3575a": [
+[
+"kuta",
+1
+]
+],
+"hbo:3581": [
+[
+"lulendo",
+1
+]
+],
+"hbo:3588": [
+[
+"bila",
+79
+],
+[
+"ti",
+33
+],
+[
+"vayi",
+4
+],
+[
+"bu",
+3
+],
+[
+"enati",
+2
+],
+[
+"voti",
+2
+],
+[
+"bukiedika",
+1
+],
+[
+"nate",
+1
+]
+],
+"hbo:3595": [
+[
+"dibodi",
+1
+]
+],
+"hbo:3602": [
+[
+"buawu bobo",
+1
+]
+],
+"hbo:3605": [
+[
+"boso",
+57
+],
+[
+"bioso",
+29
+],
+[
+"yoso",
+24
+],
+[
+"wumvimba",
+23
+],
+[
+"moso",
+16
+],
+[
+"zioso",
+8
+],
+[
+"mambu moso",
+5
+],
+[
+"woso",
+5
+]
+],
+"hbo:3612": [
+[
+"kalebi",
+3
+]
+],
+"hbo:3615": [
+[
+"mana",
+2
+],
+[
+"wumana",
+1
+],
+[
+"kiela bunga",
+1
+],
+[
+"mimana",
+1
+],
+[
+"kamana",
+1
+],
+[
+"wumanisa",
+1
+],
+[
+"madedakana",
+1
+]
+],
+"hbo:3617": [
+[
+"kioso",
+1
+]
+],
+"hbo:3627": [
+[
+"bima",
+6
+],
+[
+"sakosi",
+1
+]
+],
+"hbo:3641b": [
+[
+"beno",
+25
+],
+[
+"dieno",
+11
+],
+[
+"zieno",
+8
+],
+[
+"meno",
+6
+],
+[
+"ntualꞌeno",
+3
+],
+[
+"eno",
+3
+],
+[
+"mieno",
+2
+],
+[
+"kaluvana",
+2
+]
+],
+"hbo:3644": [
+[
+"banga",
+2
+],
+[
+"phila",
+1
+],
+[
+"yoyi",
+1
+]
+],
+"hbo:3651": [
+[
+"buawu bobo",
+9
+],
+[
+"phila",
+1
+],
+[
+"buela",
+1
+],
+[
+"buna",
+1
+],
+[
+"bosi",
+1
+],
+[
+"bobo",
+1
+]
+],
+"hbo:3651a": [
+[
+"batu kiedika",
+2
+]
+],
+"hbo:3653": [
+[
+"buangu",
+1
+]
+],
+"hbo:3653a": [
+[
+"kisalu",
+1
+]
+],
+"hbo:3654": [
+[
+"zingungu",
+2
+]
+],
+"hbo:3654b": [
+[
+"zingungu",
+1
+]
+],
+"hbo:3667": [
+[
+"kana",
+8
+]
+],
+"hbo:3669": [
+[
+"kana",
+3
+]
+],
+"hbo:3678": [
+[
+"kundu",
+3
+],
+[
+"kundu kipfumu",
+1
+]
+],
+"hbo:3680": [
+[
+"tusueka",
+1
+],
+[
+"mawala",
+1
+],
+[
+"wufuka",
+1
+],
+[
+"zifuka",
+1
+],
+[
+"difuka",
+1
+]
+],
+"hbo:3699": [
+[
+"luela kabula",
+1
+]
+],
+"hbo:3701": [
+[
+"zimbongo",
+3
+],
+[
+"palata",
+2
+],
+[
+"zimbongo palata",
+1
+],
+[
+"luvalu",
+1
+]
+],
+"hbo:3707": [
+[
+"fuemisa",
+1
+]
+],
+"hbo:3709": [
+[
+"koko",
+1
+],
+[
+"fioti",
+1
+]
+],
+"hbo:3713a": [
+[
+"disala",
+1
+]
+],
+"hbo:3727": [
+[
+"buangu nlemvo",
+1
+]
+],
+"hbo:3760a": [
+[
+"kalimele",
+1
+]
+],
+"hbo:3767": [
+[
+"malu",
+1
+]
+],
+"hbo:3772": [
+[
+"ndiela wizana",
+2
+],
+[
+"bungana",
+1
+],
+[
+"kawizani",
+1
+],
+[
+"ndilembo wizana",
+1
+],
+[
+"wubika kanga",
+1
+],
+[
+"kalembo wizana",
+1
+],
+[
+"kambulu",
+1
+],
+[
+"wuzenga",
+1
+]
+],
+"hbo:3778": [
+[
+"kalide",
+1
+]
+],
+"hbo:3789": [
+[
+"zisonimina",
+1
+],
+[
+"wusonikina",
+1
+],
+[
+"ndiela sonika",
+1
+],
+[
+"wusonika",
+1
+],
+[
+"busonama",
+1
+],
+[
+"ndiela misonika",
+1
+]
+],
+"hbo:3794": [
+[
+"sipeli",
+1
+]
+],
+"hbo:3801": [
+[
+"yunga",
+6
+]
+],
+"hbo:3807a": [
+[
+"mu",
+65
+],
+[
+"va",
+37
+],
+[
+"kuidi",
+27
+],
+[
+"ku",
+12
+],
+[
+"banga",
+9
+],
+[
+"wunkamba",
+7
+],
+[
+"wu",
+6
+],
+[
+"mu diambu",
+5
+]
+],
+"hbo:3807b": [
+[
+"mu",
+1
+],
+[
+"ma",
+1
+]
+],
+"hbo:3807z": [
+[
+"batambula",
+1
+]
+],
+"hbo:3808": [
+[
+"kadi",
+15
+],
+[
+"kasia ko",
+11
+],
+[
+"basia ko",
+10
+],
+[
+"wulendi ko",
+9
+],
+[
+"ko",
+8
+],
+[
+"kalendi ko",
+7
+],
+[
+"wusia ko",
+6
+],
+[
+"lulendi ko",
+5
+]
+],
+"hbo:3820": [
+[
+"ntima",
+5
+],
+[
+"ntimꞌandi",
+3
+],
+[
+"mintima",
+3
+],
+[
+"mioko",
+1
+]
+],
+"hbo:3824": [
+[
+"ntimꞌaku",
+4
+],
+[
+"ntima",
+4
+],
+[
+"mintima",
+1
+],
+[
+"ntimꞌandi",
+1
+]
+],
+"hbo:3827": [
+[
+"nlaki",
+1
+]
+],
+"hbo:3837": [
+[
+"labani",
+1
+]
+],
+"hbo:3843": [
+[
+"matadi",
+1
+]
+],
+"hbo:3847": [
+[
+"wumvuatisa",
+1
+],
+[
+"minledi",
+1
+]
+],
+"hbo:3863": [
+[
+"nga",
+2
+]
+],
+"hbo:3865": [
+[
+"ludi",
+1
+]
+],
+"hbo:3871": [
+[
+"zimeza",
+8
+]
+],
+"hbo:3876": [
+[
+"loti",
+2
+]
+],
+"hbo:3878": [
+[
+"levi",
+2
+]
+],
+"hbo:3881": [
+[
+"muisi levi",
+1
+],
+[
+"balevi",
+1
+]
+],
+"hbo:3885": [
+[
+"luniungutila",
+2
+],
+[
+"wuniunguta",
+1
+],
+[
+"niungutila",
+1
+],
+[
+"baniunguta",
+1
+],
+[
+"baniungutila",
+1
+]
+],
+"hbo:3887c": [
+[
+"sudikisila",
+1
+]
+],
+"hbo:3897": [
+[
+"yinua",
+1
+]
+],
+"hbo:3898": [
+[
+"nuana",
+2
+],
+[
+"bela kutunuanisa",
+1
+],
+[
+"wela nuanina",
+1
+],
+[
+"weti nuana",
+1
+]
+],
+"hbo:3899": [
+[
+"dipha",
+9
+],
+[
+"bidia",
+4
+],
+[
+"mapha",
+1
+]
+],
+"hbo:3905": [
+[
+"balembo yamisa",
+1
+]
+],
+"hbo:3906": [
+[
+"phila",
+1
+]
+],
+"hbo:3910": [
+[
+"mile",
+2
+]
+],
+"hbo:3915": [
+[
+"builu",
+14
+],
+[
+"miphipa",
+1
+],
+[
+"fuku",
+1
+]
+],
+"hbo:3920": [
+[
+"wubaka",
+1
+]
+],
+"hbo:3925": [
+[
+"longa",
+1
+],
+[
+"wela longa",
+1
+]
+],
+"hbo:3931": [
+[
+"seva",
+1
+]
+],
+"hbo:3947": [
+[
+"wubonga",
+15
+],
+[
+"babonga",
+6
+],
+[
+"bonga",
+4
+],
+[
+"bonganu",
+3
+],
+[
+"kabonga",
+2
+],
+[
+"wukuela",
+2
+],
+[
+"katotuka",
+1
+],
+[
+"wunata",
+1
+]
+],
+"hbo:3950": [
+[
+"bela tota",
+2
+],
+[
+"lutota",
+1
+],
+[
+"batota",
+1
+]
+],
+"hbo:3956": [
+[
+"ludimi",
+1
+]
+],
+"hbo:3963a": [
+[
+"bawu",
+47
+],
+[
+"mawu",
+22
+],
+[
+"wubakamba",
+12
+],
+[
+"wuba",
+11
+],
+[
+"diawu",
+10
+],
+[
+"biawu",
+10
+],
+[
+"ziawu",
+6
+],
+[
+"miawu",
+6
+]
+],
+"hbo:3966": [
+[
+"beni",
+12
+],
+[
+"ngolo",
+3
+],
+[
+"zingolo",
+1
+],
+[
+"thama",
+1
+]
+],
+"hbo:3967": [
+[
+"zikhama",
+5
+],
+[
+"khama",
+2
+]
+],
+"hbo:3972": [
+[
+"diambu",
+2
+]
+],
+"hbo:3974": [
+[
+"minda",
+1
+],
+[
+"muinda",
+1
+]
+],
+"hbo:3978": [
+[
+"dia",
+2
+]
+],
+"hbo:3979": [
+[
+"mbele",
+2
+]
+],
+"hbo:3985": [
+[
+"wumanga",
+1
+]
+],
+"hbo:3986": [
+[
+"wumanga",
+1
+]
+],
+"hbo:3999": [
+[
+"khuka",
+3
+]
+],
+"hbo:4013": [
+[
+"makangama",
+1
+]
+],
+"hbo:4024": [
+[
+"migidoli",
+1
+]
+],
+"hbo:4043": [
+[
+"nkaku",
+1
+]
+],
+"hbo:4057": [
+[
+"dikanga",
+30
+],
+[
+"mu dikanga",
+1
+]
+],
+"hbo:4060": [
+[
+"banneni",
+1
+]
+],
+"hbo:4069": [
+[
+"bila mbi",
+1
+]
+],
+"hbo:4074": [
+[
+"medesi",
+1
+]
+],
+"hbo:4080": [
+[
+"madiani",
+2
+]
+],
+"hbo:4084": [
+[
+"madiani",
+1
+]
+],
+"hbo:4100": [
+[
+"mbi",
+19
+],
+[
+"bila mbi",
+4
+],
+[
+"buevi",
+4
+],
+[
+"nani",
+3
+],
+[
+"kinsundula mbi",
+1
+],
+[
+"bila",
+1
+]
+],
+"hbo:4116": [
+[
+"wela nsualu",
+1
+],
+[
+"nsualu",
+1
+]
+],
+"hbo:4118": [
+[
+"nsualu",
+1
+]
+],
+"hbo:4124": [
+[
+"mowabi",
+5
+]
+],
+"hbo:4136": [
+[
+"ntuala",
+1
+]
+],
+"hbo:4138": [
+[
+"bibutu",
+1
+]
+],
+"hbo:4148": [
+[
+"thumbudulu",
+1
+]
+],
+"hbo:4150": [
+[
+"kimbangi",
+3
+],
+[
+"thangu",
+1
+]
+],
+"hbo:4155": [
+[
+"tombi",
+1
+]
+],
+"hbo:4159": [
+[
+"bikumu",
+3
+]
+],
+"hbo:4164": [
+[
+"mu ziphasi",
+1
+]
+],
+"hbo:4172": [
+[
+"mambu tsisi",
+1
+]
+],
+"hbo:4179": [
+[
+"moliya",
+1
+]
+],
+"hbo:4185": [
+[
+"katuka",
+2
+]
+],
+"hbo:4186": [
+[
+"zinzo",
+1
+],
+[
+"thangu",
+1
+]
+],
+"hbo:4191": [
+[
+"fua",
+4
+],
+[
+"wufua",
+4
+],
+[
+"tufua",
+4
+],
+[
+"bifua",
+2
+],
+[
+"fuila",
+2
+],
+[
+"bukiedika wela fua",
+1
+],
+[
+"kumvonda",
+1
+],
+[
+"wela fua",
+1
+]
+],
+"hbo:4194": [
+[
+"lufua",
+2
+],
+[
+"kela fua",
+1
+]
+],
+"hbo:4196": [
+[
+"diziku",
+15
+]
+],
+"hbo:4201": [
+[
+"mielo",
+1
+]
+],
+"hbo:4229": [
+[
+"ndiela bunga",
+1
+],
+[
+"wubunga",
+1
+],
+[
+"bibungana",
+1
+],
+[
+"kusuna",
+1
+],
+[
+"ndiela kusuna",
+1
+]
+],
+"hbo:4236": [
+[
+"tsongolo",
+1
+]
+],
+"hbo:4241": [
+[
+"vuza luzingu",
+1
+]
+],
+"hbo:4246": [
+[
+"makinu",
+2
+]
+],
+"hbo:4264": [
+[
+"buangu",
+5
+],
+[
+"masodi",
+2
+],
+[
+"nzo zingoto",
+1
+],
+[
+"zinzo zingoto",
+1
+],
+[
+"batu",
+1
+]
+],
+"hbo:4279": [
+[
+"mbazi",
+1
+]
+],
+"hbo:4283": [
+[
+"lumbu kilanda",
+2
+]
+],
+"hbo:4284": [
+[
+"mayindu",
+1
+]
+],
+"hbo:4294": [
+[
+"nti",
+11
+],
+[
+"dikanda",
+1
+]
+],
+"hbo:4296": [
+[
+"mbuka",
+1
+]
+],
+"hbo:4305": [
+[
+"nokisa mvula",
+1
+],
+[
+"wunokisa",
+1
+],
+[
+"ndiela kulunokisila",
+1
+]
+],
+"hbo:4306": [
+[
+"mvula",
+2
+]
+],
+"hbo:4307": [
+[
+"minsungi",
+1
+]
+],
+"hbo:4310": [
+[
+"nani",
+2
+],
+[
+"woso",
+2
+],
+[
+"nga",
+1
+],
+[
+"mutu",
+1
+]
+],
+"hbo:4315": [
+[
+"ndambu yimboti",
+1
+]
+],
+"hbo:4325": [
+[
+"nlangu",
+32
+],
+[
+"minlangu",
+3
+]
+],
+"hbo:4341": [
+[
+"ziphasi",
+2
+]
+],
+"hbo:4345": [
+[
+"kitsuisula",
+1
+]
+],
+"hbo:4372": [
+[
+"kima fuka",
+1
+]
+],
+"hbo:4373": [
+[
+"ntalu",
+1
+]
+],
+"hbo:4376": [
+[
+"lusumbisa",
+2
+],
+[
+"tusumbisa",
+1
+],
+[
+"bansumbisa",
+1
+]
+],
+"hbo:4385": [
+[
+"nkanda",
+1
+]
+],
+"hbo:4390": [
+[
+"wuwesa",
+2
+],
+[
+"yifuana",
+1
+],
+[
+"yiwala",
+1
+],
+[
+"ziela wala",
+1
+],
+[
+"wufuluka",
+1
+],
+[
+"wela fuluka",
+1
+],
+[
+"wesanu",
+1
+],
+[
+"misabuka",
+1
+]
+],
+"hbo:4392": [
+[
+"mifuluka",
+1
+]
+],
+"hbo:4393": [
+[
+"fioti",
+1
+]
+],
+"hbo:4397": [
+[
+"mbasi",
+7
+],
+[
+"bamvuala",
+2
+],
+[
+"mutu",
+1
+]
+],
+"hbo:4399": [
+[
+"kisalu",
+4
+]
+],
+"hbo:4410": [
+[
+"kipfumu",
+1
+]
+],
+"hbo:4411": [
+[
+"va buangu leka",
+1
+]
+],
+"hbo:4421": [
+[
+"mvita",
+3
+],
+[
+"masodi",
+1
+]
+],
+"hbo:4422": [
+[
+"katina",
+1
+]
+],
+"hbo:4427": [
+[
+"wuyadila",
+2
+],
+[
+"wela ba ntinu",
+1
+],
+[
+"bankitula",
+1
+],
+[
+"wukituka",
+1
+],
+[
+"luyalu",
+1
+]
+],
+"hbo:4428": [
+[
+"ntinu",
+29
+],
+[
+"mintinu",
+5
+],
+[
+"bantinu",
+1
+]
+],
+"hbo:4430": [
+[
+"ntinu",
+1
+]
+],
+"hbo:4438": [
+[
+"kipfumu",
+1
+]
+],
+"hbo:4441a": [
+[
+"malikiya",
+1
+]
+],
+"hbo:4467": [
+[
+"kipfumu",
+4
+],
+[
+"bipfumu",
+2
+]
+],
+"hbo:4478a": [
+[
+"mbi",
+1
+]
+],
+"hbo:4480": [
+[
+"mu",
+98
+],
+[
+"ku",
+20
+],
+[
+"va",
+16
+],
+[
+"tona",
+11
+],
+[
+"viokila",
+4
+],
+[
+"mu viokila",
+4
+],
+[
+"mu diambu",
+3
+],
+[
+"mi",
+2
+]
+],
+"hbo:4481": [
+[
+"kuidi",
+1
+]
+],
+"hbo:4496": [
+[
+"buangu luvundulu",
+1
+]
+],
+"hbo:4501": [
+[
+"kima bankietikanga",
+1
+]
+],
+"hbo:4503": [
+[
+"dikaba",
+3
+],
+[
+"makaba",
+2
+]
+],
+"hbo:4522": [
+[
+"bisalu ngolo",
+1
+],
+[
+"kisalu",
+1
+]
+],
+"hbo:4539": [
+[
+"fuka",
+1
+],
+[
+"lido",
+1
+]
+],
+"hbo:4541": [
+[
+"tumba kivangulu",
+1
+],
+[
+"tumba",
+1
+]
+],
+"hbo:4543": [
+[
+"nzo bima",
+1
+]
+],
+"hbo:4550": [
+[
+"nzietolo",
+1
+]
+],
+"hbo:4554": [
+[
+"bidia",
+1
+]
+],
+"hbo:4557": [
+[
+"ntalu",
+2
+],
+[
+"yitangulu",
+1
+],
+[
+"thalu",
+1
+]
+],
+"hbo:4564": [
+[
+"bansuekila",
+1
+]
+],
+"hbo:4580": [
+[
+"dipha",
+1
+]
+],
+"hbo:4583": [
+[
+"buangu",
+1
+]
+],
+"hbo:4591": [
+[
+"badi bafioti",
+1
+],
+[
+"bankaka fioti",
+1
+]
+],
+"hbo:4592": [
+[
+"fioti",
+4
+],
+[
+"bafioti",
+1
+]
+],
+"hbo:4601": [
+[
+"maaka",
+1
+]
+],
+"hbo:4605": [
+[
+"yilu",
+3
+]
+],
+"hbo:4609": [
+[
+"nzietolo",
+1
+]
+],
+"hbo:4616": [
+[
+"mu diambu",
+5
+],
+[
+"mu",
+1
+],
+[
+"bobo muingi",
+1
+]
+],
+"hbo:4639": [
+[
+"bisalu",
+1
+],
+[
+"kisalu",
+1
+]
+],
+"hbo:4656": [
+[
+"tumba kimbimbi",
+1
+],
+[
+"tumba",
+1
+]
+],
+"hbo:4672": [
+[
+"wumona",
+2
+],
+[
+"yimona",
+1
+],
+[
+"tubakidi",
+1
+],
+[
+"wumonokono",
+1
+],
+[
+"ndimueni",
+1
+],
+[
+"ndimona",
+1
+]
+],
+"hbo:4682": [
+[
+"mapha makambu luvi",
+1
+]
+],
+"hbo:4687": [
+[
+"zithumunu",
+6
+],
+[
+"muina",
+1
+]
+],
+"hbo:4700": [
+[
+"bisiku",
+1
+]
+],
+"hbo:4713": [
+[
+"muisi ezipite",
+6
+]
+],
+"hbo:4714": [
+[
+"ezipite",
+95
+],
+[
+"basi ezipite",
+18
+],
+[
+"ku ezipite",
+1
+]
+],
+"hbo:4720": [
+[
+"buangu kinlongo",
+1
+]
+],
+"hbo:4725": [
+[
+"buangu",
+8
+]
+],
+"hbo:4731": [
+[
+"nti",
+1
+]
+],
+"hbo:4735": [
+[
+"bibulu",
+4
+]
+],
+"hbo:4758": [
+[
+"tala",
+1
+],
+[
+"kitoko",
+1
+],
+[
+"diambu",
+1
+]
+],
+"hbo:4766": [
+[
+"luela yika",
+1
+]
+],
+"hbo:4775": [
+[
+"lenza",
+1
+],
+[
+"wuloza",
+1
+]
+],
+"hbo:4784": [
+[
+"lukotila",
+1
+]
+],
+"hbo:4808": [
+[
+"wumanga",
+1
+]
+],
+"hbo:4809": [
+[
+"meliba",
+1
+]
+],
+"hbo:4813": [
+[
+"miliyami",
+2
+]
+],
+"hbo:4818": [
+[
+"saleti",
+2
+]
+],
+"hbo:4820": [
+[
+"luvunu",
+1
+]
+],
+"hbo:4832": [
+[
+"belusila",
+1
+]
+],
+"hbo:4843": [
+[
+"bamonisa ziphasi",
+1
+]
+],
+"hbo:4844": [
+[
+"biti ndudi",
+1
+]
+],
+"hbo:4853a": [
+[
+"mambu",
+1
+]
+],
+"hbo:4863": [
+[
+"zinzungu",
+1
+]
+],
+"hbo:4871": [
+[
+"ndibotula",
+1
+]
+],
+"hbo:4872": [
+[
+"moyize",
+107
+],
+[
+"kuela moyize",
+1
+],
+[
+"moyize moyize",
+1
+],
+[
+"miandi",
+1
+]
+],
+"hbo:4888": [
+[
+"vinda",
+1
+]
+],
+"hbo:4889": [
+[
+"bunga",
+1
+]
+],
+"hbo:4904": [
+[
+"leka",
+1
+]
+],
+"hbo:4908": [
+[
+"nzo ngoto",
+5
+]
+],
+"hbo:4910": [
+[
+"wela kutuyadila",
+1
+],
+[
+"nyadi",
+1
+]
+],
+"hbo:4929": [
+[
+"nloko",
+2
+]
+],
+"hbo:4931": [
+[
+"kudikeba",
+1
+],
+[
+"mambu",
+1
+]
+],
+"hbo:4932": [
+[
+"khumbu zizole",
+1
+],
+[
+"zikhumbu zizole",
+1
+]
+],
+"hbo:4940": [
+[
+"makanda",
+1
+]
+],
+"hbo:4941": [
+[
+"mina",
+3
+],
+[
+"vangilanga",
+1
+],
+[
+"kiedika",
+1
+]
+],
+"hbo:4945": [
+[
+"nuikina",
+1
+]
+],
+"hbo:4947": [
+[
+"yilu",
+1
+]
+],
+"hbo:4951": [
+[
+"luyalu",
+2
+]
+],
+"hbo:4959": [
+[
+"bela simba",
+1
+]
+],
+"hbo:4960": [
+[
+"nyengo",
+1
+]
+],
+"hbo:4970": [
+[
+"thangu mbi",
+1
+]
+],
+"hbo:4975": [
+[
+"nsinga",
+1
+]
+],
+"hbo:4993b": [
+[
+"babika",
+1
+],
+[
+"buela",
+1
+],
+[
+"luzonza",
+1
+],
+[
+"lutota",
+1
+],
+[
+"wuzinga",
+1
+],
+[
+"luvanga",
+1
+],
+[
+"bungana",
+1
+],
+[
+"zinga",
+1
+]
+],
+"hbo:4994": [
+[
+"bika",
+2
+],
+[
+"ndikulomba",
+1
+]
+],
+"hbo:4995": [
+[
+"yikambulu yokolo",
+1
+]
+],
+"hbo:5002": [
+[
+"wutuba",
+4
+],
+[
+"tubidi",
+1
+],
+[
+"katubidi",
+1
+]
+],
+"hbo:5003": [
+[
+"vanga kitsuza",
+1
+]
+],
+"hbo:5006": [
+[
+"bela lenza",
+1
+],
+[
+"balenza",
+1
+]
+],
+"hbo:5009": [
+[
+"bidilu",
+2
+]
+],
+"hbo:5012": [
+[
+"bakinda",
+1
+]
+],
+"hbo:5015b": [
+[
+"nebo",
+1
+]
+],
+"hbo:5018": [
+[
+"nebuzaladani",
+1
+]
+],
+"hbo:5019": [
+[
+"nebukadinezali",
+1
+]
+],
+"hbo:5027": [
+[
+"tala",
+2
+]
+],
+"hbo:5028": [
+[
+"nebati",
+1
+]
+],
+"hbo:5030": [
+[
+"mbikudi",
+6
+],
+[
+"mimbikudi",
+5
+]
+],
+"hbo:5031": [
+[
+"mbikudi nketo",
+1
+]
+],
+"hbo:5045": [
+[
+"negebi",
+1
+]
+],
+"hbo:5046": [
+[
+"wutelimina",
+1
+],
+[
+"wulenda kuyisudikisila",
+1
+],
+[
+"bantelimina",
+1
+],
+[
+"bakamba",
+1
+],
+[
+"ndiyolukila",
+1
+]
+],
+"hbo:5048": [
+[
+"ndambu",
+2
+],
+[
+"va ntuala",
+2
+],
+[
+"yandi",
+1
+]
+],
+"hbo:5050": [
+[
+"kitotukila",
+1
+]
+],
+"hbo:5061": [
+[
+"nsongo",
+1
+]
+],
+"hbo:5062": [
+[
+"ndiela bula",
+1
+],
+[
+"kavonda",
+1
+],
+[
+"kulununga",
+1
+]
+],
+"hbo:5063": [
+[
+"nsongo",
+1
+]
+],
+"hbo:5065": [
+[
+"bapfumu bisalu",
+2
+]
+],
+"hbo:5066": [
+[
+"bafikama",
+2
+],
+[
+"wufikama",
+2
+],
+[
+"lufikama",
+1
+],
+[
+"banatina",
+1
+]
+],
+"hbo:5068": [
+[
+"wuzodidi",
+1
+]
+],
+"hbo:5070": [
+[
+"nadabi",
+1
+]
+],
+"hbo:5071": [
+[
+"makaba",
+1
+]
+],
+"hbo:5080": [
+[
+"wuzimbala",
+1
+]
+],
+"hbo:5089a": [
+[
+"niandi",
+2
+],
+[
+"yawu",
+1
+],
+[
+"diawu",
+1
+],
+[
+"kiawu",
+1
+],
+[
+"misonika",
+1
+]
+],
+"hbo:5090": [
+[
+"wunata",
+2
+],
+[
+"ziba diata",
+1
+]
+],
+"hbo:5104": [
+[
+"nlangu",
+1
+]
+],
+"hbo:5105a": [
+[
+"beto",
+24
+],
+[
+"eto",
+6
+],
+[
+"zieto",
+6
+],
+[
+"dieto",
+4
+],
+[
+"meto",
+4
+],
+[
+"mieto",
+2
+],
+[
+"tuba",
+2
+],
+[
+"kutuyadila",
+1
+]
+],
+"hbo:5105b": [
+[
+"bawu",
+3
+],
+[
+"kunkitula",
+2
+],
+[
+"widi",
+2
+],
+[
+"miandi",
+1
+],
+[
+"miawu",
+1
+],
+[
+"beni",
+1
+],
+[
+"yandi",
+1
+],
+[
+"kima",
+1
+]
+],
+"hbo:5115a": [
+[
+"ndiela kunzitisa",
+1
+]
+],
+"hbo:5117": [
+[
+"mavuanda",
+1
+]
+],
+"hbo:5126": [
+[
+"nuni",
+2
+]
+],
+"hbo:5127": [
+[
+"wutina",
+3
+],
+[
+"bika tutina",
+1
+],
+[
+"baba tina",
+1
+]
+],
+"hbo:5128": [
+[
+"wubika bazimbala",
+1
+]
+],
+"hbo:5141": [
+[
+"pheti",
+1
+]
+],
+"hbo:5146": [
+[
+"nowa",
+4
+]
+],
+"hbo:5148": [
+[
+"kubanata",
+1
+],
+[
+"kuba songa",
+1
+]
+],
+"hbo:5152": [
+[
+"nawoli",
+1
+]
+],
+"hbo:5157": [
+[
+"wela vana kiuka",
+1
+]
+],
+"hbo:5158": [
+[
+"mvuila nlangu",
+3
+],
+[
+"minlangu",
+1
+]
+],
+"hbo:5159": [
+[
+"kiuka",
+1
+]
+],
+"hbo:5162": [
+[
+"wumona kiadi",
+1
+],
+[
+"ndimueni kiadi",
+1
+],
+[
+"kumbomba",
+1
+],
+[
+"bombo",
+1
+],
+[
+"balula mayindu",
+1
+]
+],
+"hbo:5168": [
+[
+"beto",
+2
+],
+[
+"tudi",
+1
+]
+],
+"hbo:5175": [
+[
+"nioka",
+4
+]
+],
+"hbo:5178": [
+[
+"sengo kibuakusu",
+2
+],
+[
+"zisieni sengo kibuakusu",
+1
+]
+],
+"hbo:5186": [
+[
+"nonuna",
+6
+],
+[
+"wunonuna",
+6
+],
+[
+"ndiela nonuna",
+1
+],
+[
+"bavukumuna",
+1
+]
+],
+"hbo:5193": [
+[
+"wukuna",
+1
+]
+],
+"hbo:5204a": [
+[
+"wuntuma",
+6
+],
+[
+"minu",
+4
+],
+[
+"wumbieka",
+2
+],
+[
+"ndiela",
+2
+],
+[
+"buama",
+2
+],
+[
+"ndivutudila",
+2
+],
+[
+"wumvukumuna",
+1
+],
+[
+"kumvutudila",
+1
+]
+],
+"hbo:5207": [
+[
+"kitoko",
+1
+]
+],
+"hbo:5216": [
+[
+"minda",
+1
+]
+],
+"hbo:5219": [
+[
+"malasi",
+2
+]
+],
+"hbo:5221": [
+[
+"wubula",
+3
+],
+[
+"ndiela vonda",
+3
+],
+[
+"wuvonda",
+2
+],
+[
+"wulembo zuba",
+1
+],
+[
+"bula",
+1
+],
+[
+"wuzuba",
+1
+],
+[
+"wela zuba",
+1
+],
+[
+"wela nunga",
+1
+]
+],
+"hbo:5227": [
+[
+"diambu",
+1
+],
+[
+"ku",
+1
+]
+],
+"hbo:5230": [
+[
+"bayindula kimosi",
+1
+]
+],
+"hbo:5234": [
+[
+"wuzaba",
+3
+],
+[
+"tala",
+1
+],
+[
+"kunzaba",
+1
+]
+],
+"hbo:5234a": [
+[
+"wukitula nzenza",
+1
+]
+],
+"hbo:5237": [
+[
+"banzenza",
+1
+]
+],
+"hbo:5254": [
+[
+"wutota",
+2
+],
+[
+"ndiela kubafiela",
+1
+],
+[
+"lutota",
+1
+],
+[
+"bathota",
+1
+]
+],
+"hbo:5265": [
+[
+"batotuka",
+6
+],
+[
+"bayenda",
+1
+],
+[
+"balembo kuiza",
+1
+],
+[
+"bayenda ntuala",
+1
+],
+[
+"wutotuka",
+1
+],
+[
+"yiba kuenda",
+1
+]
+],
+"hbo:5273": [
+[
+"zikhini",
+1
+]
+],
+"hbo:5275": [
+[
+"zisapatu",
+2
+]
+],
+"hbo:5283": [
+[
+"namani",
+2
+]
+],
+"hbo:5287": [
+[
+"wuloza",
+1
+]
+],
+"hbo:5288": [
+[
+"muana",
+10
+],
+[
+"bisadi",
+2
+],
+[
+"bana",
+1
+],
+[
+"ditoko",
+1
+]
+],
+"hbo:5291": [
+[
+"bandumba",
+1
+],
+[
+"ndumba",
+1
+]
+],
+"hbo:5301": [
+[
+"wuvemunina",
+1
+]
+],
+"hbo:5307": [
+[
+"babua",
+2
+],
+[
+"fua",
+1
+],
+[
+"ziela bua",
+1
+],
+[
+"luela bua",
+1
+],
+[
+"yibua",
+1
+],
+[
+"bayinika",
+1
+],
+[
+"bakinda",
+1
+],
+[
+"kuidi",
+1
+]
+],
+"hbo:5310a": [
+[
+"bamuangana",
+1
+]
+],
+"hbo:5315": [
+[
+"batu",
+3
+],
+[
+"vangu",
+1
+],
+[
+"muelꞌaku",
+1
+],
+[
+"muelꞌawu",
+1
+],
+[
+"muelꞌama",
+1
+],
+[
+"kukivana",
+1
+],
+[
+"muelꞌandi",
+1
+]
+],
+"hbo:5321": [
+[
+"nefatali",
+1
+]
+],
+"hbo:5324": [
+[
+"yitelama",
+1
+]
+],
+"hbo:5331": [
+[
+"zithangu",
+1
+]
+],
+"hbo:5337": [
+[
+"kula",
+2
+],
+[
+"wuvukisa",
+1
+],
+[
+"babonga",
+1
+]
+],
+"hbo:5347": [
+[
+"nketo",
+1
+]
+],
+"hbo:5352": [
+[
+"kumbika kambu kunsambisa",
+1
+]
+],
+"hbo:5375": [
+[
+"wutala",
+3
+],
+[
+"wuyamikina",
+2
+],
+[
+"batombula",
+2
+],
+[
+"tombula",
+1
+],
+[
+"zinata",
+1
+],
+[
+"wutombula",
+1
+],
+[
+"yinata",
+1
+],
+[
+"tambula",
+1
+]
+],
+"hbo:5377": [
+[
+"wumvukumuna",
+1
+]
+],
+"hbo:5381": [
+[
+"bakuma",
+1
+]
+],
+"hbo:5387": [
+[
+"bapfumu",
+1
+]
+],
+"hbo:5394": [
+[
+"vula",
+1
+],
+[
+"wela kuka",
+1
+]
+],
+"hbo:5397": [
+[
+"phemo",
+2
+]
+],
+"hbo:5406": [
+[
+"nkanda",
+1
+]
+],
+"hbo:5408": [
+[
+"mizenga",
+1
+],
+[
+"wuzenga",
+1
+]
+],
+"hbo:5414": [
+[
+"wuvana",
+9
+],
+[
+"ndiela vana",
+3
+],
+[
+"wumvana",
+2
+],
+[
+"ndibieka",
+2
+],
+[
+"kaluvana",
+2
+],
+[
+"ndiela tula",
+2
+],
+[
+"wela kuluvana",
+2
+],
+[
+"kela kuvana",
+2
+]
+],
+"hbo:5437": [
+[
+"mizungidila",
+1
+],
+[
+"wubazungidila",
+1
+],
+[
+"wuvutudi",
+1
+]
+],
+"hbo:5439": [
+[
+"va zungidila",
+1
+],
+[
+"ndambu zioso",
+1
+],
+[
+"kuyizungidila",
+1
+],
+[
+"zieto",
+1
+]
+],
+"hbo:5442": [
+[
+"nsitu",
+1
+]
+],
+"hbo:5445": [
+[
+"wela nata",
+1
+]
+],
+"hbo:5450": [
+[
+"bisalu",
+3
+]
+],
+"hbo:5459": [
+[
+"kiuka",
+1
+]
+],
+"hbo:5462": [
+[
+"dibazungidila",
+1
+]
+],
+"hbo:5470": [
+[
+"nloko",
+2
+]
+],
+"hbo:5483": [
+[
+"ziphunda",
+2
+],
+[
+"phunda",
+2
+]
+],
+"hbo:5488": [
+[
+"biti",
+2
+],
+[
+"mbuaki",
+1
+]
+],
+"hbo:5493": [
+[
+"wukatula",
+3
+],
+[
+"ndifikama",
+1
+],
+[
+"wufikama",
+1
+],
+[
+"batotuka",
+1
+],
+[
+"lukatuka",
+1
+],
+[
+"wunkatula",
+1
+],
+[
+"bikatula",
+1
+]
+],
+"hbo:5503": [
+[
+"minkiti",
+2
+]
+],
+"hbo:5512a": [
+[
+"sini",
+2
+]
+],
+"hbo:5514": [
+[
+"sinayi",
+8
+]
+],
+"hbo:5518": [
+[
+"zinzungu",
+1
+]
+],
+"hbo:5523": [
+[
+"sukoti",
+1
+]
+],
+"hbo:5545": [
+[
+"wulemvukila",
+1
+],
+[
+"ndilemvukila",
+1
+],
+[
+"ndiela kuba lemvukila",
+1
+]
+],
+"hbo:5553": [
+[
+"ditadi",
+3
+]
+],
+"hbo:5561": [
+[
+"malasi",
+1
+]
+],
+"hbo:5564": [
+[
+"wela tula",
+1
+]
+],
+"hbo:5572": [
+[
+"finti",
+5
+]
+],
+"hbo:5582": [
+[
+"kukikindisa",
+1
+]
+],
+"hbo:5587": [
+[
+"mayindu",
+1
+]
+],
+"hbo:5608": [
+[
+"tanga",
+2
+],
+[
+"tangulu",
+1
+],
+[
+"wutelimina",
+1
+],
+[
+"wubatelimina",
+1
+],
+[
+"tuntelimina",
+1
+],
+[
+"kuyitanga",
+1
+],
+[
+"bantelimina",
+1
+]
+],
+"hbo:5608a": [
+[
+"nsoniki",
+2
+]
+],
+"hbo:5612": [
+[
+"buku",
+4
+]
+],
+"hbo:5617": [
+[
+"sefaravayimi",
+1
+]
+],
+"hbo:5619": [
+[
+"bela kunzuba matadi",
+1
+]
+],
+"hbo:5631": [
+[
+"pfumu",
+1
+]
+],
+"hbo:5641": [
+[
+"wusueka",
+1
+]
+],
+"hbo:5647": [
+[
+"sala",
+2
+],
+[
+"basadisa",
+2
+],
+[
+"tusadila",
+2
+],
+[
+"bakitula bavika",
+1
+],
+[
+"lusadila",
+1
+],
+[
+"mu sadila",
+1
+],
+[
+"wusadila",
+1
+],
+[
+"tuela kusadila",
+1
+]
+],
+"hbo:5650": [
+[
+"kisadi",
+13
+],
+[
+"bisadi",
+13
+],
+[
+"bavika",
+2
+]
+],
+"hbo:5656": [
+[
+"bisalu",
+4
+],
+[
+"kisalu",
+4
+],
+[
+"bisalu bavika",
+2
+]
+],
+"hbo:5674": [
+[
+"tuviokila",
+2
+],
+[
+"sabuka",
+2
+],
+[
+"bavioka",
+1
+],
+[
+"ndiela vioka",
+1
+],
+[
+"vioka",
+1
+],
+[
+"lulembo lenza",
+1
+],
+[
+"wukota",
+1
+],
+[
+"wulembo sabuka",
+1
+]
+],
+"hbo:5676": [
+[
+"ku disimu",
+1
+]
+],
+"hbo:5677": [
+[
+"hebeli",
+2
+]
+],
+"hbo:5680": [
+[
+"ebelewo",
+3
+],
+[
+"baebelewo",
+3
+]
+],
+"hbo:5682": [
+[
+"abalimi",
+1
+]
+],
+"hbo:5695": [
+[
+"kimuana ngombi",
+2
+],
+[
+"tumba kimuana ngombi",
+2
+],
+[
+"bana",
+1
+]
+],
+"hbo:5703": [
+[
+"kalumani",
+1
+]
+],
+"hbo:5704": [
+[
+"nate",
+26
+],
+[
+"kuna",
+1
+],
+[
+"kadi",
+1
+],
+[
+"mu",
+1
+],
+[
+"zithangu",
+1
+],
+[
+"ayi",
+1
+]
+],
+"hbo:5707": [
+[
+"kimbangi",
+1
+]
+],
+"hbo:5712": [
+[
+"nkangu",
+16
+],
+[
+"lukutukunu",
+1
+]
+],
+"hbo:5715": [
+[
+"kimbangi",
+3
+],
+[
+"zinzengolo",
+1
+]
+],
+"hbo:5731": [
+[
+"edeni",
+2
+]
+],
+"hbo:5749a": [
+[
+"ndilembo tela mbangi",
+1
+]
+],
+"hbo:5750": [
+[
+"buela",
+8
+],
+[
+"diaka",
+5
+],
+[
+"beni",
+2
+],
+[
+"widi diaka",
+2
+],
+[
+"yinkaka",
+1
+],
+[
+"misiedi",
+1
+],
+[
+"fioti",
+1
+]
+],
+"hbo:5755a": [
+[
+"ava",
+1
+]
+],
+"hbo:5769": [
+[
+"zithangu zioso",
+5
+],
+[
+"zithangu",
+2
+]
+],
+"hbo:5771": [
+[
+"mambimbi",
+5
+],
+[
+"masumu",
+2
+]
+],
+"hbo:5775": [
+[
+"zinuni",
+3
+]
+],
+"hbo:5782": [
+[
+"wukindisa",
+1
+]
+],
+"hbo:5786": [
+[
+"bavonda",
+1
+]
+],
+"hbo:5794": [
+[
+"yingolo",
+1
+],
+[
+"ngolo",
+1
+]
+],
+"hbo:5795": [
+[
+"zikhombo",
+1
+]
+],
+"hbo:5797": [
+[
+"ngolo",
+1
+]
+],
+"hbo:5800": [
+[
+"wubika",
+2
+],
+[
+"loza",
+1
+],
+[
+"wuloza",
+1
+],
+[
+"yekula",
+1
+]
+],
+"hbo:5828": [
+[
+"nsadisi",
+1
+]
+],
+"hbo:5830": [
+[
+"ezela",
+5
+]
+],
+"hbo:5867a": [
+[
+"elami",
+1
+]
+],
+"hbo:5869": [
+[
+"meso",
+28
+],
+[
+"dibulu",
+2
+],
+[
+"wumona",
+1
+],
+[
+"va meso",
+1
+],
+[
+"zitho",
+1
+]
+],
+"hbo:5892": [
+[
+"mavula",
+7
+],
+[
+"divula",
+2
+]
+],
+"hbo:5903": [
+[
+"pheni",
+1
+]
+],
+"hbo:5921": [
+[
+"va",
+69
+],
+[
+"va yilu",
+17
+],
+[
+"mu",
+13
+],
+[
+"va ndambu",
+8
+],
+[
+"mu diambu",
+6
+],
+[
+"ayi",
+5
+],
+[
+"ku",
+5
+],
+[
+"kuidi",
+4
+]
+],
+"hbo:5922": [
+[
+"mambu",
+1
+]
+],
+"hbo:5923": [
+[
+"vangu",
+4
+]
+],
+"hbo:5927": [
+[
+"wukuma",
+4
+],
+[
+"kuma",
+4
+],
+[
+"kuenda",
+3
+],
+[
+"zitotuka",
+2
+],
+[
+"botula",
+2
+],
+[
+"mayiza",
+2
+],
+[
+"wubotula",
+2
+],
+[
+"wumota",
+2
+]
+],
+"hbo:5929": [
+[
+"meza",
+1
+]
+],
+"hbo:5930": [
+[
+"dikaba diyoko",
+7
+],
+[
+"makaba mayoko",
+2
+],
+[
+"dikaba",
+2
+]
+],
+"hbo:5959": [
+[
+"ndumba",
+1
+]
+],
+"hbo:5971": [
+[
+"batu",
+92
+],
+[
+"wubazungidila",
+1
+],
+[
+"masodi",
+1
+]
+],
+"hbo:5971a": [
+[
+"batu",
+1
+],
+[
+"bakulu",
+1
+]
+],
+"hbo:5973": [
+[
+"ayi",
+12
+],
+[
+"va kimosi",
+6
+],
+[
+"yandi",
+3
+],
+[
+"kuidi",
+2
+],
+[
+"ntuala",
+1
+],
+[
+"va",
+1
+]
+],
+"hbo:5975": [
+[
+"telama",
+4
+],
+[
+"batelama",
+3
+],
+[
+"zingila",
+1
+],
+[
+"telimini",
+1
+],
+[
+"kala",
+1
+],
+[
+"ndiela telama",
+1
+],
+[
+"ndieti sadila",
+1
+],
+[
+"wutelama",
+1
+]
+],
+"hbo:5978": [
+[
+"ayi",
+1
+]
+],
+"hbo:5982": [
+[
+"dikunzi",
+4
+],
+[
+"makunzi",
+1
+]
+],
+"hbo:5983": [
+[
+"amoni",
+1
+]
+],
+"hbo:5999": [
+[
+"ziphasi",
+1
+]
+],
+"hbo:6003": [
+[
+"amaleki",
+1
+]
+],
+"hbo:6010": [
+[
+"ndimba",
+1
+]
+],
+"hbo:6016a": [
+[
+"kitezolo",
+1
+]
+],
+"hbo:6018": [
+[
+"omili",
+1
+]
+],
+"hbo:6025": [
+[
+"vinu",
+1
+]
+],
+"hbo:6030": [
+[
+"wuvutudila",
+3
+],
+[
+"bavutula",
+2
+],
+[
+"ndivutudila",
+2
+],
+[
+"wuvutula",
+1
+],
+[
+"wuba kumvutudila",
+1
+],
+[
+"tuba",
+1
+],
+[
+"kumvutudila",
+1
+],
+[
+"wela vutula",
+1
+]
+],
+"hbo:6031": [
+[
+"bamonisa ziphasi",
+2
+],
+[
+"wumvangila mambimbi",
+1
+],
+[
+"tumukina",
+1
+],
+[
+"wukikulula",
+1
+]
+],
+"hbo:6031b": [
+[
+"bayamikina",
+2
+],
+[
+"wubayimbidila",
+1
+],
+[
+"minkunga",
+1
+],
+[
+"bayimbila",
+1
+]
+],
+"hbo:6040": [
+[
+"ziphasi",
+1
+]
+],
+"hbo:6051": [
+[
+"dituti",
+7
+]
+],
+"hbo:6062": [
+[
+"anaki",
+1
+]
+],
+"hbo:6075": [
+[
+"bakindisa",
+1
+]
+],
+"hbo:6083": [
+[
+"mbungi",
+5
+]
+],
+"hbo:6086": [
+[
+"minti",
+7
+],
+[
+"nti",
+7
+],
+[
+"zikhuni",
+7
+],
+[
+"binti",
+5
+]
+],
+"hbo:6087a": [
+[
+"wumona ziphasi",
+1
+],
+[
+"mona kiadi",
+1
+]
+],
+"hbo:6098": [
+[
+"mambu",
+2
+]
+],
+"hbo:6099": [
+[
+"ngolo",
+2
+],
+[
+"dingolo",
+1
+]
+],
+"hbo:6105": [
+[
+"baluta buelama",
+1
+]
+],
+"hbo:6106": [
+[
+"beni",
+1
+]
+],
+"hbo:6118": [
+[
+"bila",
+1
+]
+],
+"hbo:6123": [
+[
+"wukanga",
+1
+]
+],
+"hbo:6135": [
+[
+"sita",
+1
+]
+],
+"hbo:6137": [
+[
+"zikhutu",
+1
+]
+],
+"hbo:6153": [
+[
+"masika",
+5
+]
+],
+"hbo:6157": [
+[
+"zinzinzi",
+4
+]
+],
+"hbo:6158": [
+[
+"minganga",
+1
+]
+],
+"hbo:6160": [
+[
+"mintoto",
+2
+]
+],
+"hbo:6172": [
+[
+"buevi ziphasi",
+1
+]
+],
+"hbo:6175": [
+[
+"diela",
+1
+]
+],
+"hbo:6186": [
+[
+"wukubika",
+1
+],
+[
+"wuvanga",
+1
+]
+],
+"hbo:6212": [
+[
+"biti",
+5
+]
+],
+"hbo:6213": [
+[
+"bavanga",
+16
+],
+[
+"wuvanga",
+15
+],
+[
+"vanga",
+7
+],
+[
+"kavanga",
+5
+],
+[
+"ndivanga",
+3
+],
+[
+"luvanga",
+3
+],
+[
+"ndiela vanga",
+3
+],
+[
+"wela vanga",
+3
+]
+],
+"hbo:6215": [
+[
+"esawu",
+1
+]
+],
+"hbo:6218": [
+[
+"kumi",
+1
+],
+[
+"kikumi",
+1
+]
+],
+"hbo:6223": [
+[
+"nkua kimvuama",
+1
+]
+],
+"hbo:6224": [
+[
+"yikumi",
+1
+]
+],
+"hbo:6225": [
+[
+"wuba mu muisi",
+1
+]
+],
+"hbo:6227": [
+[
+"muisi",
+2
+]
+],
+"hbo:6235": [
+[
+"kumi",
+3
+]
+],
+"hbo:6240": [
+[
+"kumi",
+5
+]
+],
+"hbo:6242": [
+[
+"makumuadi",
+5
+]
+],
+"hbo:6249": [
+[
+"yimosi",
+1
+]
+],
+"hbo:6256": [
+[
+"bu",
+1
+],
+[
+"thangu",
+1
+]
+],
+"hbo:6258": [
+[
+"buabu",
+14
+],
+[
+"tona buabu",
+1
+]
+],
+"hbo:6279": [
+[
+"wusambila",
+1
+],
+[
+"wuwa nsambu",
+1
+],
+[
+"lusambila",
+1
+]
+],
+"hbo:6290": [
+[
+"falani",
+2
+]
+],
+"hbo:6293": [
+[
+"wela kutuvonda",
+1
+],
+[
+"wuntudila",
+1
+]
+],
+"hbo:6297": [
+[
+"zimvumbi",
+2
+]
+],
+"hbo:6307": [
+[
+"padani alami",
+1
+]
+],
+"hbo:6310": [
+[
+"munu",
+4
+],
+[
+"banga katuma",
+2
+],
+[
+"lutumunu",
+2
+],
+[
+"kafueti",
+1
+],
+[
+"munuꞌaku",
+1
+],
+[
+"katuba",
+1
+]
+],
+"hbo:6311": [
+[
+"vava",
+1
+]
+],
+"hbo:6318": [
+[
+"potifali",
+1
+]
+],
+"hbo:6367": [
+[
+"pi ahiloti",
+2
+]
+],
+"hbo:6368": [
+[
+"bivusu",
+1
+]
+],
+"hbo:6381": [
+[
+"matsiminanga",
+1
+],
+[
+"ngolo",
+1
+]
+],
+"hbo:6382": [
+[
+"bikumu",
+1
+]
+],
+"hbo:6389": [
+[
+"faleki",
+1
+]
+],
+"hbo:6413": [
+[
+"phulusu",
+1
+],
+[
+"basiala",
+1
+]
+],
+"hbo:6430": [
+[
+"bafilisiti",
+1
+]
+],
+"hbo:6435": [
+[
+"muingi kalendi ko",
+1
+],
+[
+"kabika",
+1
+],
+[
+"ko",
+1
+],
+[
+"bika babika",
+1
+]
+],
+"hbo:6437": [
+[
+"wubaluka",
+2
+],
+[
+"wutala",
+1
+],
+[
+"wela baluka",
+1
+]
+],
+"hbo:6438": [
+[
+"zitsongi",
+1
+]
+],
+"hbo:6440": [
+[
+"ntuala",
+25
+],
+[
+"zizi",
+6
+],
+[
+"ntualꞌaku",
+6
+],
+[
+"diambu",
+4
+],
+[
+"va",
+3
+],
+[
+"ntualꞌeno",
+3
+],
+[
+"bizizi",
+3
+],
+[
+"va yilu",
+2
+]
+],
+"hbo:6446": [
+[
+"kitoko",
+3
+]
+],
+"hbo:6449": [
+[
+"pisiga",
+1
+]
+],
+"hbo:6452": [
+[
+"ndiela vioka",
+1
+],
+[
+"wuvioka",
+1
+]
+],
+"hbo:6452a": [
+[
+"vasuka",
+1
+],
+[
+"bazungidila",
+1
+]
+],
+"hbo:6453": [
+[
+"pasika",
+2
+]
+],
+"hbo:6458": [
+[
+"wela zenga",
+1
+]
+],
+"hbo:6459": [
+[
+"tumba",
+1
+]
+],
+"hbo:6470": [
+[
+"wumona kiadi",
+1
+]
+],
+"hbo:6471": [
+[
+"zikhumbu",
+3
+],
+[
+"khumbu zizole",
+1
+],
+[
+"khumbu",
+1
+],
+[
+"zikhumbu zizole",
+1
+]
+],
+"hbo:6485": [
+[
+"wuntumina",
+2
+],
+[
+"wumbieka nyadi",
+1
+],
+[
+"batangu",
+1
+]
+],
+"hbo:6491": [
+[
+"mela zibuka",
+1
+],
+[
+"mazibuka",
+1
+],
+[
+"wuzibula",
+1
+]
+],
+"hbo:6499": [
+[
+"ngombi",
+4
+],
+[
+"zingombi zimbakala",
+1
+]
+],
+"hbo:6509": [
+[
+"buta bana",
+1
+],
+[
+"babuta bana",
+1
+],
+[
+"babuta",
+1
+]
+],
+"hbo:6510": [
+[
+"zingombi",
+2
+]
+],
+"hbo:6522": [
+[
+"pelizi",
+2
+]
+],
+"hbo:6524": [
+[
+"zitotuka",
+1
+]
+],
+"hbo:6529": [
+[
+"mimbutu",
+5
+]
+],
+"hbo:6531": [
+[
+"ngolo ziphasi",
+1
+],
+[
+"ngolo",
+1
+]
+],
+"hbo:6532": [
+[
+"lido",
+1
+]
+],
+"hbo:6539": [
+[
+"pelasi",
+4
+]
+],
+"hbo:6544": [
+[
+"lulembo katula",
+1
+]
+],
+"hbo:6547": [
+[
+"falawo",
+60
+]
+],
+"hbo:6555": [
+[
+"bamuangana",
+1
+]
+],
+"hbo:6561": [
+[
+"bakatula",
+1
+]
+],
+"hbo:6565": [
+[
+"babundula",
+1
+]
+],
+"hbo:6571": [
+[
+"batu ziphunda",
+4
+]
+],
+"hbo:6572": [
+[
+"nkanda",
+1
+]
+],
+"hbo:6584": [
+[
+"babotula",
+1
+]
+],
+"hbo:6588": [
+[
+"zinzimbala",
+1
+]
+],
+"hbo:6605": [
+[
+"wuzibula",
+2
+],
+[
+"kazibula",
+2
+]
+],
+"hbo:6607": [
+[
+"muelo",
+2
+],
+[
+"va muelo",
+1
+]
+],
+"hbo:6619": [
+[
+"pitomi",
+1
+]
+],
+"hbo:6622": [
+[
+"wulenda kuzisudikisila",
+1
+],
+[
+"wutusudikisila",
+1
+],
+[
+"wusudikisila",
+1
+],
+[
+"katusudikisila",
+1
+],
+[
+"wulenda kuyisudikisila",
+1
+],
+[
+"kuyisudikisila",
+1
+]
+],
+"hbo:6623": [
+[
+"tsundu",
+1
+]
+],
+"hbo:6629": [
+[
+"mamemi",
+5
+],
+[
+"mameme",
+1
+]
+],
+"hbo:6635": [
+[
+"masodi",
+3
+],
+[
+"minkangu",
+1
+]
+],
+"hbo:6651": [
+[
+"wukutikisa",
+1
+]
+],
+"hbo:6662": [
+[
+"wusonga",
+2
+],
+[
+"kisonga",
+1
+]
+],
+"hbo:6663": [
+[
+"kiela kitula basonga",
+1
+]
+],
+"hbo:6666": [
+[
+"wusonga",
+1
+],
+[
+"busonga",
+1
+]
+],
+"hbo:6667a": [
+[
+"sedekiasi",
+3
+]
+],
+"hbo:6672a": [
+[
+"midi",
+3
+]
+],
+"hbo:6677": [
+[
+"tsingu",
+1
+]
+],
+"hbo:6680": [
+[
+"katuma",
+4
+],
+[
+"katumini",
+3
+],
+[
+"wuvana lutumunu",
+2
+],
+[
+"nditumina",
+2
+],
+[
+"wutumina",
+1
+],
+[
+"ndiela kukutuma",
+1
+],
+[
+"kantuma",
+1
+],
+[
+"tumina",
+1
+]
+],
+"hbo:6696b": [
+[
+"wuvanga",
+1
+]
+],
+"hbo:6697": [
+[
+"ditadi",
+2
+]
+],
+"hbo:6711": [
+[
+"wulembo yamisa",
+1
+],
+[
+"kutusekinina",
+1
+],
+[
+"sakana",
+1
+]
+],
+"hbo:6718": [
+[
+"vonda bibulu",
+1
+]
+],
+"hbo:6721": [
+[
+"sidoni",
+2
+]
+],
+"hbo:6722": [
+[
+"sidoni",
+1
+]
+],
+"hbo:6738": [
+[
+"lusadusu",
+1
+]
+],
+"hbo:6743": [
+[
+"wutsadisa",
+1
+],
+[
+"nunga",
+1
+],
+[
+"luela dedakana",
+1
+]
+],
+"hbo:6748": [
+[
+"yiyokolo",
+2
+]
+],
+"hbo:6754": [
+[
+"mfikula",
+1
+]
+],
+"hbo:6757": [
+[
+"kitsuisula lufua",
+1
+]
+],
+"hbo:6770": [
+[
+"bamona phuila",
+1
+]
+],
+"hbo:6772": [
+[
+"phuila",
+1
+]
+],
+"hbo:6779": [
+[
+"totuka",
+1
+],
+[
+"wutotula",
+1
+],
+[
+"mimena",
+1
+]
+],
+"hbo:6790": [
+[
+"zini",
+2
+]
+],
+"hbo:6798": [
+[
+"miyuma",
+1
+]
+],
+"hbo:6817": [
+[
+"bayamikina",
+2
+],
+[
+"wulembo yamikina",
+1
+],
+[
+"wuyamikina",
+1
+]
+],
+"hbo:6818": [
+[
+"bidilu",
+2
+]
+],
+"hbo:6823": [
+[
+"wela divuika",
+1
+]
+],
+"hbo:6835": [
+[
+"kinzungu",
+3
+]
+],
+"hbo:6845": [
+[
+"wusueka",
+1
+],
+[
+"sueka",
+1
+]
+],
+"hbo:6854": [
+[
+"bisioto",
+2
+]
+],
+"hbo:6855": [
+[
+"sefola",
+1
+]
+],
+"hbo:6865": [
+[
+"tile",
+1
+]
+],
+"hbo:6875": [
+[
+"mafuta",
+2
+]
+],
+"hbo:6879": [
+[
+"wubela buazi",
+1
+]
+],
+"hbo:6883": [
+[
+"buazi",
+1
+]
+],
+"hbo:6886": [
+[
+"salapeta",
+1
+]
+],
+"hbo:6900": [
+[
+"tombi",
+1
+]
+],
+"hbo:6908": [
+[
+"wukutikisa",
+1
+]
+],
+"hbo:6912": [
+[
+"wuziku",
+2
+]
+],
+"hbo:6913": [
+[
+"biziami",
+1
+],
+[
+"ziami",
+1
+]
+],
+"hbo:6915": [
+[
+"bafukama",
+2
+]
+],
+"hbo:6918": [
+[
+"dinlongo",
+1
+]
+],
+"hbo:6921": [
+[
+"esite",
+3
+],
+[
+"phemo esite",
+1
+]
+],
+"hbo:6924": [
+[
+"esite",
+1
+]
+],
+"hbo:6925": [
+[
+"kuidi",
+1
+]
+],
+"hbo:6939": [
+[
+"sediloni",
+1
+]
+],
+"hbo:6942": [
+[
+"monisa bunlongo",
+2
+],
+[
+"wukibieka kinlongo",
+1
+]
+],
+"hbo:6944": [
+[
+"wunlongo",
+1
+]
+],
+"hbo:6945": [
+[
+"babakala",
+1
+]
+],
+"hbo:6946": [
+[
+"kadesi",
+2
+]
+],
+"hbo:6950": [
+[
+"wukutikisa",
+2
+],
+[
+"bakutakana",
+1
+],
+[
+"kutakana",
+1
+]
+],
+"hbo:6951": [
+[
+"nkangu",
+4
+],
+[
+"lukutukunu",
+2
+],
+[
+"dibundu",
+1
+]
+],
+"hbo:6963": [
+[
+"mbembo",
+19
+],
+[
+"nzazi",
+2
+],
+[
+"mbemboꞌama",
+1
+],
+[
+"bidumu",
+1
+],
+[
+"mbembo nzazi",
+1
+],
+[
+"samuna nsamu",
+1
+]
+],
+"hbo:6965": [
+[
+"telama",
+4
+],
+[
+"wutelama",
+3
+],
+[
+"batelama",
+3
+],
+[
+"lutelama",
+2
+],
+[
+"katelimisa",
+2
+],
+[
+"ndieti kindisa",
+1
+],
+[
+"ndiela kindisa",
+1
+],
+[
+"yitelama",
+1
+]
+],
+"hbo:6967": [
+[
+"zangama",
+1
+]
+],
+"hbo:6973": [
+[
+"bamona boma",
+1
+]
+],
+"hbo:6996": [
+[
+"yifioti",
+1
+],
+[
+"wufioti",
+1
+]
+],
+"hbo:6996a": [
+[
+"nleki",
+3
+],
+[
+"fioti",
+1
+]
+],
+"hbo:6999": [
+[
+"bela yoka",
+1
+],
+[
+"yoka",
+1
+]
+],
+"hbo:7004": [
+[
+"ansa",
+2
+]
+],
+"hbo:7028": [
+[
+"kisoni",
+1
+]
+],
+"hbo:7043": [
+[
+"bela kusinga",
+1
+],
+[
+"wutona lenza",
+1
+],
+[
+"ndenza",
+1
+],
+[
+"tukatudila",
+1
+],
+[
+"phamba",
+1
+],
+[
+"wuyekula",
+1
+]
+],
+"hbo:7045": [
+[
+"tsingulu",
+1
+]
+],
+"hbo:7058": [
+[
+"falina",
+3
+]
+],
+"hbo:7062": [
+[
+"biwombo",
+1
+]
+],
+"hbo:7065": [
+[
+"bamona kikhenene",
+1
+]
+],
+"hbo:7068": [
+[
+"luzolo lungolo",
+1
+]
+],
+"hbo:7069": [
+[
+"wusumba",
+1
+]
+],
+"hbo:7070": [
+[
+"nti",
+1
+]
+],
+"hbo:7093": [
+[
+"mavioka",
+1
+],
+[
+"mivioka",
+1
+],
+[
+"mimana",
+1
+],
+[
+"bamana",
+1
+],
+[
+"suka",
+1
+]
+],
+"hbo:7105": [
+[
+"kuela",
+1
+]
+],
+"hbo:7107": [
+[
+"wufuema",
+1
+]
+],
+"hbo:7121": [
+[
+"tela",
+5
+],
+[
+"wutela",
+5
+],
+[
+"wuntedila",
+4
+],
+[
+"yitela",
+2
+],
+[
+"bela kuntedila",
+2
+],
+[
+"wutedila",
+1
+],
+[
+"tedolo",
+1
+],
+[
+"kuntedila",
+1
+]
+],
+"hbo:7122": [
+[
+"yitotukidi",
+1
+],
+[
+"kukudengana",
+1
+],
+[
+"wumonikina",
+1
+],
+[
+"badengana",
+1
+]
+],
+"hbo:7126": [
+[
+"fikama",
+2
+],
+[
+"kafikama",
+2
+],
+[
+"wela tambika",
+2
+],
+[
+"kakuma",
+1
+]
+],
+"hbo:7130": [
+[
+"khatitsika",
+4
+],
+[
+"bima khati",
+1
+],
+[
+"va khatitsika",
+1
+],
+[
+"khatitsikꞌeno",
+1
+],
+[
+"mayindu",
+1
+]
+],
+"hbo:7133": [
+[
+"dikaba",
+2
+]
+],
+"hbo:7136": [
+[
+"mamonikina",
+1
+]
+],
+"hbo:7138": [
+[
+"wufikimini",
+1
+],
+[
+"yifikama",
+1
+],
+[
+"nduka",
+1
+]
+],
+"hbo:7160": [
+[
+"kiba lezama",
+1
+]
+],
+"hbo:7161": [
+[
+"ziphoka",
+3
+]
+],
+"hbo:7165": [
+[
+"bima kangila",
+1
+]
+],
+"hbo:7167": [
+[
+"ndiela tabula",
+2
+],
+[
+"batabula",
+1
+],
+[
+"tabula",
+1
+]
+],
+"hbo:7175": [
+[
+"mabaya",
+1
+]
+],
+"hbo:7182": [
+[
+"wa",
+1
+]
+],
+"hbo:7185": [
+[
+"ndiela kindisa",
+1
+],
+[
+"wututudila",
+1
+]
+],
+"hbo:7186": [
+[
+"ngolo",
+3
+],
+[
+"kiphasi",
+1
+],
+[
+"mandudi",
+1
+]
+],
+"hbo:7197": [
+[
+"ndilembo tota",
+1
+]
+],
+"hbo:7199": [
+[
+"loza",
+1
+]
+],
+"hbo:7200": [
+[
+"wumona",
+13
+],
+[
+"kamona",
+10
+],
+[
+"tala",
+9
+],
+[
+"bamona",
+8
+],
+[
+"mona",
+6
+],
+[
+"wutala",
+3
+],
+[
+"wela mona",
+3
+],
+[
+"ndimona",
+2
+]
+],
+"hbo:7218": [
+[
+"ntu",
+3
+],
+[
+"yilu",
+2
+],
+[
+"pfumu",
+1
+],
+[
+"va yilu",
+1
+]
+],
+"hbo:7223": [
+[
+"zitheti",
+2
+],
+[
+"khumbu yitheti",
+1
+],
+[
+"yitheti",
+1
+],
+[
+"yiviokila",
+1
+]
+],
+"hbo:7225": [
+[
+"thonono",
+1
+]
+],
+"hbo:7227": [
+[
+"mawombo",
+3
+],
+[
+"bawombo",
+2
+],
+[
+"biwombo",
+2
+],
+[
+"bufueni",
+1
+],
+[
+"wuwombo",
+1
+],
+[
+"kulutidi",
+1
+],
+[
+"batu bawombo",
+1
+]
+],
+"hbo:7227a": [
+[
+"pfumu",
+1
+]
+],
+"hbo:7230": [
+[
+"bawombo",
+1
+]
+],
+"hbo:7235": [
+[
+"babuelama",
+2
+],
+[
+"ndiela todisa buwombo",
+1
+],
+[
+"ndiela todisa",
+1
+],
+[
+"buelama",
+1
+],
+[
+"buwombo",
+1
+],
+[
+"buela buelama",
+1
+],
+[
+"ndiela buela",
+1
+],
+[
+"bankaka biwombo",
+1
+]
+],
+"hbo:7235a": [
+[
+"mutu wuzaba",
+1
+]
+],
+"hbo:7235b": [
+[
+"wunneni",
+1
+],
+[
+"yiwombo",
+1
+]
+],
+"hbo:7242": [
+[
+"sieni",
+1
+]
+],
+"hbo:7251": [
+[
+"ndambu ziya zifuanana",
+1
+]
+],
+"hbo:7259": [
+[
+"lebeka",
+2
+]
+],
+"hbo:7270": [
+[
+"lutumu kinsueki",
+2
+],
+[
+"lutumu",
+1
+],
+[
+"lutumu tala",
+1
+]
+],
+"hbo:7272": [
+[
+"malu",
+2
+],
+[
+"kulandakana",
+1
+]
+],
+"hbo:7273": [
+[
+"bayenda malu",
+1
+]
+],
+"hbo:7275": [
+[
+"bazuba",
+1
+],
+[
+"banzuba",
+1
+]
+],
+"hbo:7287": [
+[
+"bayadila",
+1
+]
+],
+"hbo:7291": [
+[
+"balandakana",
+2
+]
+],
+"hbo:7307": [
+[
+"phemo",
+5
+],
+[
+"pheve",
+2
+],
+[
+"ntimꞌandi",
+1
+]
+],
+"hbo:7311": [
+[
+"wunanguna",
+2
+],
+[
+"tombula",
+1
+],
+[
+"ndiela kunzangula",
+1
+]
+],
+"hbo:7321": [
+[
+"bayamikina",
+1
+]
+],
+"hbo:7323": [
+[
+"babotula nsualu",
+1
+]
+],
+"hbo:7330": [
+[
+"yisi mbote ko",
+1
+]
+],
+"hbo:7339": [
+[
+"buangu",
+1
+]
+],
+"hbo:7341": [
+[
+"ndambu",
+1
+]
+],
+"hbo:7342": [
+[
+"yinneni",
+1
+]
+],
+"hbo:7346": [
+[
+"lobowami",
+7
+]
+],
+"hbo:7347": [
+[
+"tuta ditadi",
+1
+]
+],
+"hbo:7350": [
+[
+"thama",
+4
+]
+],
+"hbo:7356": [
+[
+"kiadi",
+1
+]
+],
+"hbo:7363": [
+[
+"yiba",
+1
+]
+],
+"hbo:7364": [
+[
+"yobila",
+1
+],
+[
+"wukisukula",
+1
+],
+[
+"kisukula",
+1
+]
+],
+"hbo:7368": [
+[
+"thama",
+1
+]
+],
+"hbo:7378": [
+[
+"bazonza",
+1
+],
+[
+"luzonza",
+1
+]
+],
+"hbo:7381": [
+[
+"malasi matsudi",
+1
+]
+],
+"hbo:7386": [
+[
+"phamba",
+1
+]
+],
+"hbo:7392": [
+[
+"mutu wuvuanda",
+2
+]
+],
+"hbo:7393": [
+[
+"saleti",
+7
+]
+],
+"hbo:7399": [
+[
+"bima",
+2
+]
+],
+"hbo:7408": [
+[
+"bakutikisa",
+1
+]
+],
+"hbo:7411": [
+[
+"wuloza",
+2
+]
+],
+"hbo:7420": [
+[
+"madionga",
+1
+]
+],
+"hbo:7430": [
+[
+"bindiatilanga",
+1
+]
+],
+"hbo:7431": [
+[
+"bibulu bindiatilanga",
+2
+],
+[
+"bibulu",
+1
+]
+],
+"hbo:7451": [
+[
+"mambimbi",
+8
+],
+[
+"kimbimbi",
+1
+],
+[
+"zimbimbi",
+1
+],
+[
+"yimbimbi",
+1
+]
+],
+"hbo:7451b": [
+[
+"mambimbi",
+1
+],
+[
+"kimbimbi",
+1
+]
+],
+"hbo:7452": [
+[
+"bayamikina",
+1
+]
+],
+"hbo:7453": [
+[
+"ndiaku",
+4
+],
+[
+"ndiandi",
+1
+]
+],
+"hbo:7455": [
+[
+"zimbimbi",
+1
+]
+],
+"hbo:7456": [
+[
+"yimona nzala",
+1
+]
+],
+"hbo:7458": [
+[
+"kanda",
+8
+],
+[
+"nzala",
+1
+]
+],
+"hbo:7459": [
+[
+"nzala",
+1
+]
+],
+"hbo:7462": [
+[
+"dikila",
+2
+],
+[
+"dikila mamemi",
+1
+],
+[
+"dia",
+1
+]
+],
+"hbo:7466": [
+[
+"lewu",
+1
+]
+],
+"hbo:7473": [
+[
+"minsungi",
+1
+]
+],
+"hbo:7486": [
+[
+"lamesesi",
+3
+]
+],
+"hbo:7489": [
+[
+"wumonisa ziphasi",
+2
+],
+[
+"kiadi",
+1
+],
+[
+"mona kiadi",
+1
+]
+],
+"hbo:7495": [
+[
+"tubelukila",
+1
+]
+],
+"hbo:7503": [
+[
+"kuyekula",
+1
+]
+],
+"hbo:7504": [
+[
+"balebakana",
+1
+]
+],
+"hbo:7508": [
+[
+"lefidimi",
+2
+]
+],
+"hbo:7523": [
+[
+"vonda",
+1
+]
+],
+"hbo:7534": [
+[
+"zikambulu",
+1
+]
+],
+"hbo:7535": [
+[
+"vayi",
+2
+],
+[
+"kaka",
+1
+]
+],
+"hbo:7563": [
+[
+"bambimbi",
+2
+]
+],
+"hbo:7585": [
+[
+"tsi bafua",
+2
+]
+],
+"hbo:7592": [
+[
+"wunyuvula",
+1
+],
+[
+"balomba",
+1
+],
+[
+"bavana",
+1
+]
+],
+"hbo:7604": [
+[
+"basiala",
+2
+],
+[
+"wusiala",
+2
+],
+[
+"bisala",
+1
+],
+[
+"tusiedi",
+1
+]
+],
+"hbo:7611": [
+[
+"basiala",
+1
+]
+],
+"hbo:7617": [
+[
+"babaka",
+1
+]
+],
+"hbo:7626": [
+[
+"dikanda",
+3
+]
+],
+"hbo:7628": [
+[
+"mutu wukangama",
+1
+],
+[
+"buvika",
+1
+]
+],
+"hbo:7637": [
+[
+"tsambudi",
+1
+],
+[
+"wutsambudi",
+1
+],
+[
+"yitsambudi",
+1
+]
+],
+"hbo:7641": [
+[
+"mintu",
+3
+],
+[
+"mintu ble",
+1
+]
+],
+"hbo:7646": [
+[
+"luyukuta",
+1
+],
+[
+"wela yukuta",
+1
+]
+],
+"hbo:7647": [
+[
+"biwombo",
+4
+]
+],
+"hbo:7648": [
+[
+"tuyukuta",
+1
+],
+[
+"yiwombo",
+1
+]
+],
+"hbo:7649": [
+[
+"wuyukutidi",
+1
+]
+],
+"hbo:7650": [
+[
+"ndilefa ndefi",
+3
+],
+[
+"kalefila ndefi",
+3
+]
+],
+"hbo:7651": [
+[
+"tsambuadi",
+10
+],
+[
+"tsambudi",
+3
+]
+],
+"hbo:7655": [
+[
+"tsambuadi",
+1
+]
+],
+"hbo:7657": [
+[
+"lusambudi",
+1
+]
+],
+"hbo:7665": [
+[
+"wuzibukuna",
+1
+],
+[
+"wubukuna",
+1
+]
+],
+"hbo:7666": [
+[
+"sumba ble",
+2
+],
+[
+"sumba",
+2
+]
+],
+"hbo:7668": [
+[
+"ble",
+1
+]
+],
+"hbo:7676": [
+[
+"saba",
+1
+],
+[
+"lumbu saba",
+1
+]
+],
+"hbo:7703": [
+[
+"yibungu",
+1
+]
+],
+"hbo:7704": [
+[
+"tsola",
+4
+],
+[
+"zitsola",
+3
+],
+[
+"nsitu",
+1
+]
+],
+"hbo:7706": [
+[
+"ngolo yoso",
+3
+]
+],
+"hbo:7710": [
+[
+"miyokolo",
+1
+]
+],
+"hbo:7716": [
+[
+"dimemi",
+7
+]
+],
+"hbo:7723": [
+[
+"phamba",
+2
+]
+],
+"hbo:7725": [
+[
+"wuvutuka",
+6
+],
+[
+"bavutuka",
+5
+],
+[
+"vutuka",
+3
+],
+[
+"luvutuka",
+2
+],
+[
+"bavutudila",
+2
+],
+[
+"tuela vutuka",
+1
+],
+[
+"wiza kumvutudila",
+1
+],
+[
+"bamvutula",
+1
+]
+],
+"hbo:7752": [
+[
+"bikoti",
+1
+]
+],
+"hbo:7760": [
+[
+"wutula",
+6
+],
+[
+"ndiela kunkitula",
+2
+],
+[
+"wuntula",
+2
+],
+[
+"wumbieka",
+2
+],
+[
+"wukitula",
+2
+],
+[
+"tula",
+2
+],
+[
+"mu",
+1
+],
+[
+"batula",
+1
+]
+],
+"hbo:7775": [
+[
+"mbembo ziphasi",
+1
+]
+],
+"hbo:7782": [
+[
+"tulumbeta",
+2
+]
+],
+"hbo:7793": [
+[
+"sule",
+1
+]
+],
+"hbo:7794": [
+[
+"ngombi",
+1
+]
+],
+"hbo:7812a": [
+[
+"bafukimina",
+2
+],
+[
+"sambila",
+1
+],
+[
+"mifukimina",
+1
+],
+[
+"bilembo kumfukimina",
+1
+],
+[
+"bafukama",
+1
+],
+[
+"bamfukimina",
+1
+],
+[
+"biela fukama",
+1
+],
+[
+"wufukimina",
+1
+]
+],
+"hbo:7819": [
+[
+"vonda",
+1
+],
+[
+"wela kudivonda",
+1
+],
+[
+"wela vonda",
+1
+],
+[
+"wuvonda",
+1
+],
+[
+"wuba vondila",
+1
+],
+[
+"bavonda",
+1
+]
+],
+"hbo:7822": [
+[
+"ziphuta",
+3
+]
+],
+"hbo:7843": [
+[
+"bunga",
+2
+],
+[
+"yibunga",
+1
+],
+[
+"bavanga mambimbi",
+1
+]
+],
+"hbo:7845": [
+[
+"yibola",
+1
+]
+],
+"hbo:7848": [
+[
+"akasia",
+1
+]
+],
+"hbo:7860": [
+[
+"bakulutu",
+1
+]
+],
+"hbo:7872": [
+[
+"bununu",
+1
+]
+],
+"hbo:7873": [
+[
+"wukidi bisalu",
+1
+]
+],
+"hbo:7879": [
+[
+"wulembo yindula",
+1
+]
+],
+"hbo:7880": [
+[
+"nti",
+2
+]
+],
+"hbo:7891": [
+[
+"bayimbila",
+1
+],
+[
+"ndiela yimbila",
+1
+],
+[
+"luyimbila",
+1
+]
+],
+"hbo:7892a": [
+[
+"nkunga",
+1
+]
+],
+"hbo:7901": [
+[
+"yiza tuleka",
+2
+],
+[
+"leka",
+2
+],
+[
+"wuleka",
+1
+]
+],
+"hbo:7911": [
+[
+"biela zimbakana",
+1
+]
+],
+"hbo:7919": [
+[
+"baka nduenga",
+1
+],
+[
+"wutoma",
+1
+]
+],
+"hbo:7921": [
+[
+"ndieka kiadi",
+1
+]
+],
+"hbo:7925": [
+[
+"wutelama",
+2
+],
+[
+"batelama nsuka",
+1
+],
+[
+"zikhumbu",
+1
+]
+],
+"hbo:7926": [
+[
+"mavangiti",
+2
+]
+],
+"hbo:7927a": [
+[
+"sikemi",
+3
+]
+],
+"hbo:7931": [
+[
+"ndizinga",
+1
+],
+[
+"divuanda",
+1
+],
+[
+"kuluvuandisa",
+1
+]
+],
+"hbo:7934": [
+[
+"ndiandi",
+1
+]
+],
+"hbo:7939": [
+[
+"mfutu",
+1
+],
+[
+"kufuta",
+1
+]
+],
+"hbo:7958": [
+[
+"zinuni",
+1
+]
+],
+"hbo:7965": [
+[
+"ndembama",
+3
+],
+[
+"mamboti",
+1
+],
+[
+"buevi badidi",
+1
+],
+[
+"buevi madidi",
+1
+],
+[
+"badidi",
+1
+],
+[
+"widi bumboti",
+1
+],
+[
+"bumboti",
+1
+]
+],
+"hbo:7969": [
+[
+"bitatu",
+5
+],
+[
+"zitatu",
+2
+],
+[
+"batatu",
+1
+]
+],
+"hbo:7970": [
+[
+"makumatatu",
+3
+]
+],
+"hbo:7971": [
+[
+"wuntuma",
+7
+],
+[
+"wutuma",
+6
+],
+[
+"wufidisa",
+3
+],
+[
+"nonuna",
+2
+],
+[
+"ndikutuma",
+2
+],
+[
+"tuma",
+2
+],
+[
+"bika kayenda",
+2
+],
+[
+"kabika bayenda",
+2
+]
+],
+"hbo:7972": [
+[
+"thumunu",
+1
+]
+],
+"hbo:7974": [
+[
+"sala",
+2
+]
+],
+"hbo:7979": [
+[
+"meza",
+1
+]
+],
+"hbo:7991": [
+[
+"bapfumu",
+1
+]
+],
+"hbo:7992": [
+[
+"kintatu",
+2
+],
+[
+"yintatu",
+1
+],
+[
+"wuntatu",
+1
+]
+],
+"hbo:7993": [
+[
+"wuloza",
+3
+],
+[
+"wutula",
+1
+],
+[
+"tuloza",
+1
+],
+[
+"baloza",
+1
+],
+[
+"luela baloza",
+1
+],
+[
+"loza",
+1
+],
+[
+"banloza",
+1
+]
+],
+"hbo:7999": [
+[
+"dimana",
+1
+]
+],
+"hbo:8002": [
+[
+"makaba ndembama",
+1
+],
+[
+"ndembama",
+1
+]
+],
+"hbo:8003": [
+[
+"wumvimba",
+2
+]
+],
+"hbo:8010": [
+[
+"salomo",
+5
+]
+],
+"hbo:8027": [
+[
+"vutukanu khumbu yintatu",
+1
+],
+[
+"bavanga bobo khumbu yintatu",
+1
+]
+],
+"hbo:8032": [
+[
+"thama",
+1
+]
+],
+"hbo:8033": [
+[
+"kuna",
+18
+],
+[
+"katotuka",
+1
+],
+[
+"vana",
+1
+],
+[
+"ba",
+1
+]
+],
+"hbo:8034": [
+[
+"dizina",
+20
+]
+],
+"hbo:8035": [
+[
+"semi",
+2
+]
+],
+"hbo:8040": [
+[
+"lumoso",
+1
+]
+],
+"hbo:8055": [
+[
+"wela mona khini",
+1
+]
+],
+"hbo:8057": [
+[
+"khini",
+1
+]
+],
+"hbo:8064": [
+[
+"diyilu",
+21
+]
+],
+"hbo:8066": [
+[
+"yinana",
+1
+]
+],
+"hbo:8071": [
+[
+"minledi",
+2
+]
+],
+"hbo:8081": [
+[
+"mafuta",
+5
+]
+],
+"hbo:8082": [
+[
+"yimbote",
+1
+]
+],
+"hbo:8084": [
+[
+"makumanana",
+1
+]
+],
+"hbo:8085": [
+[
+"wila",
+4
+],
+[
+"wuwilu",
+4
+],
+[
+"bawa",
+4
+],
+[
+"wuwa",
+3
+],
+[
+"kawa",
+3
+],
+[
+"wa",
+3
+],
+[
+"ndiwa",
+2
+],
+[
+"ndiwilu",
+2
+]
+],
+"hbo:8088": [
+[
+"dizina",
+1
+]
+],
+"hbo:8098": [
+[
+"semaya",
+1
+]
+],
+"hbo:8104": [
+[
+"luela keba",
+3
+],
+[
+"tumukina",
+3
+],
+[
+"keba",
+3
+],
+[
+"wulunda",
+1
+],
+[
+"kikeba",
+1
+],
+[
+"wela tumukina",
+1
+],
+[
+"bela keba",
+1
+]
+],
+"hbo:8111": [
+[
+"samali",
+6
+]
+],
+"hbo:8121": [
+[
+"muini",
+1
+]
+],
+"hbo:8130": [
+[
+"banlenda",
+3
+],
+[
+"bambeni",
+1
+]
+],
+"hbo:8138a": [
+[
+"yiyiza",
+1
+],
+[
+"vutukanu diaka",
+1
+],
+[
+"bavutuka diaka",
+1
+]
+],
+"hbo:8141": [
+[
+"mimvu",
+22
+],
+[
+"mvu",
+10
+],
+[
+"mimvu miodi",
+3
+],
+[
+"mintanu",
+1
+]
+],
+"hbo:8145": [
+[
+"yimmuadi",
+2
+],
+[
+"khumbu yimmuadi",
+1
+],
+[
+"wummuadi",
+1
+]
+],
+"hbo:8147": [
+[
+"zizole",
+5
+],
+[
+"buadi",
+3
+],
+[
+"biodi",
+3
+],
+[
+"muadi",
+1
+],
+[
+"wummuadi",
+1
+]
+],
+"hbo:8159": [
+[
+"tula ntima",
+1
+]
+],
+"hbo:8179": [
+[
+"mielo",
+1
+],
+[
+"mavula",
+1
+],
+[
+"muelo",
+1
+]
+],
+"hbo:8193": [
+[
+"disimu",
+2
+],
+[
+"ndambu",
+2
+]
+],
+"hbo:8198": [
+[
+"nketo mvika",
+4
+],
+[
+"kisadi nketo",
+1
+]
+],
+"hbo:8199": [
+[
+"bika kasambisa",
+1
+]
+],
+"hbo:8201": [
+[
+"tsambusulu",
+1
+]
+],
+"hbo:8210": [
+[
+"matotuka",
+1
+]
+],
+"hbo:8242": [
+[
+"sakosi",
+1
+]
+],
+"hbo:8247": [
+[
+"mbongo",
+1
+]
+],
+"hbo:8248": [
+[
+"wumvana kanua",
+1
+],
+[
+"wunuisa",
+1
+],
+[
+"wela kubanuisa",
+1
+]
+],
+"hbo:8267": [
+[
+"luvunu",
+2
+]
+],
+"hbo:8269": [
+[
+"pfumu",
+7
+],
+[
+"bapfumu",
+1
+]
+],
+"hbo:8283": [
+[
+"sala",
+5
+]
+],
+"hbo:8286": [
+[
+"selungi",
+1
+]
+],
+"hbo:8297": [
+[
+"salayi",
+8
+]
+],
+"hbo:8313": [
+[
+"wukiyoka",
+2
+],
+[
+"luela biyoka",
+1
+]
+],
+"hbo:8317": [
+[
+"babuelama",
+1
+],
+[
+"yela wala",
+1
+]
+],
+"hbo:8334": [
+[
+"wunsadila",
+1
+]
+],
+"hbo:8336": [
+[
+"lino",
+1
+]
+],
+"hbo:8337": [
+[
+"zisambanu",
+2
+]
+],
+"hbo:8345": [
+[
+"sambanu",
+1
+]
+],
+"hbo:8354": [
+[
+"nua",
+4
+],
+[
+"tunua",
+1
+],
+[
+"banua",
+1
+],
+[
+"wunua",
+1
+],
+[
+"wuba nua",
+1
+]
+],
+"hbo:8378": [
+[
+"kitoko",
+1
+]
+],
+"hbo:8380": [
+[
+"bitsimba",
+1
+]
+],
+"hbo:8384": [
+[
+"figi",
+1
+]
+],
+"hbo:8389": [
+[
+"nitu",
+1
+],
+[
+"kitoko",
+1
+]
+],
+"hbo:8392": [
+[
+"masuwa",
+2
+],
+[
+"katini",
+2
+]
+],
+"hbo:8403": [
+[
+"mfikula",
+2
+]
+],
+"hbo:8414": [
+[
+"wuphamba",
+1
+]
+],
+"hbo:8415": [
+[
+"dibulu dinneni",
+1
+],
+[
+"minlangu",
+1
+]
+],
+"hbo:8432": [
+[
+"khatitsika",
+9
+],
+[
+"khatitsikꞌawu",
+2
+],
+[
+"khati",
+2
+],
+[
+"kimosi",
+1
+],
+[
+"mu",
+1
+],
+[
+"yawu",
+1
+]
+],
+"hbo:8446": [
+[
+"tala",
+4
+],
+[
+"batala",
+3
+],
+[
+"tomba",
+1
+],
+[
+"lutala",
+1
+]
+],
+"hbo:8451": [
+[
+"mina",
+6
+]
+],
+"hbo:8453": [
+[
+"bavuanda",
+1
+]
+],
+"hbo:8478": [
+[
+"tsi",
+3
+],
+[
+"ku tsi",
+1
+],
+[
+"va buangu ki",
+1
+],
+[
+"buangu",
+1
+],
+[
+"va tsi",
+1
+],
+[
+"va buangu",
+1
+]
+],
+"hbo:8518": [
+[
+"bannangika",
+1
+]
+],
+"hbo:8519": [
+[
+"luniungutila",
+2
+],
+[
+"niungutila",
+1
+]
+],
+"hbo:8535": [
+[
+"wuvuandila sui",
+1
+]
+],
+"hbo:8543": [
+[
+"thama",
+1
+]
+],
+"hbo:8544": [
+[
+"mfikula",
+1
+]
+],
+"hbo:8548": [
+[
+"zithangu zioso",
+1
+]
+],
+"hbo:8549": [
+[
+"wukambulu tsembolo",
+1
+],
+[
+"dikambulu kieta",
+1
+],
+[
+"yikambulu kieta",
+1
+]
+],
+"hbo:8552": [
+[
+"zioso zimana bua",
+1
+],
+[
+"yimana fua",
+1
+],
+[
+"bimana",
+1
+]
+],
+"hbo:8569": [
+[
+"nganzi",
+1
+]
+],
+"hbo:8574": [
+[
+"bibuangu",
+1
+]
+],
+"hbo:8582": [
+[
+"wuzimbala",
+1
+],
+[
+"tuba mazimbala",
+1
+]
+],
+"hbo:8585": [
+[
+"dibulu",
+2
+]
+],
+"hbo:8591": [
+[
+"seva",
+1
+]
+],
+"hbo:8596": [
+[
+"ngoma",
+1
+],
+[
+"zingoma",
+1
+]
+],
+"hbo:8609": [
+[
+"batunga",
+1
+]
+],
+"hbo:8610": [
+[
+"wumbuila",
+1
+],
+[
+"kanganu",
+1
+],
+[
+"bankanga",
+1
+]
+],
+"hbo:8641": [
+[
+"makaba",
+2
+]
+],
+"hbo:8643": [
+[
+"mbembo",
+1
+]
+],
+"hbo:8646": [
+[
+"tela",
+1
+]
+],
+"hbo:8659": [
+[
+"talesisi",
+1
+]
+],
+"hbo:8664": [
+[
+"tisibe",
+1
+]
+],
+"hbo:8668": [
+[
+"ndungunu",
+1
+]
+],
+"hbo:8671": [
+[
+"wuvua",
+2
+]
+],
+"hbo:8672": [
+[
+"vua",
+1
+]
+],
+"hbo:8673": [
+[
+"luvua",
+1
+]
+]
+}
+}
